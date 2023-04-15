@@ -15,6 +15,12 @@ run/main_scene="res://ScenesAndScripts/main.tscn"
 config/features=PackedStringArray("4.0", "Mobile")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Balance="*res://DataSystem/DataClasses/Balance.gd"
+Profile="*res://DataSystem/DataClasses/Profile.gd"
+Skins="*res://DataSystem/DataClasses/Skins.gd"
+
 [display]
 
 window/size/viewport_width=540

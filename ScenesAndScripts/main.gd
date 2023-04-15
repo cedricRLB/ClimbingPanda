@@ -1,7 +1,7 @@
 extends Control
 
 func _ready():
-	$Label.text = tr("Play");
+	$Label.text = Profile.getUsername()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
