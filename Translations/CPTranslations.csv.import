@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://deis3saxolspq"
+
+[deps]
+
+files=["res://Translations/CPTranslations.en_US.translation", "res://Translations/CPTranslations.fr_FR.translation"]
+
+source_file="res://Translations/CPTranslations.csv"
+dest_files=["res://Translations/CPTranslations.en_US.translation", "res://Translations/CPTranslations.fr_FR.translation"]
+
+[params]
+
+compress=true
+delimiter=0
