@@ -1,8 +1,11 @@
-[gd_scene load_steps=6 format=3 uid="uid://cehwg0avpeex2"]
+[gd_scene load_steps=9 format=3 uid="uid://cehwg0avpeex2"]
 
 [ext_resource type="PackedScene" uid="uid://cnv2esj0vb6r5" path="res://ScenesAndScripts/components/TopBar.tscn" id="1_3l5an"]
+[ext_resource type="Texture2D" uid="uid://br2ofpgo0fvsm" path="res://Ressources/UI principal/FONDJEUTEMPO.png" id="1_55w1k"]
 [ext_resource type="Texture2D" uid="uid://bbfj60gmauxis" path="res://Ressources/UI principal/Bouton PLAY.svg" id="2_gjk4d"]
 [ext_resource type="FontFile" uid="uid://xg3i0c40s3tv" path="res://Ressources/Font/Outfit-Black.ttf" id="3_td1if"]
+[ext_resource type="Texture2D" uid="uid://1wm60exwktl5" path="res://Ressources/UI principal/Barre Outils.svg" id="5_gcvtq"]
+[ext_resource type="Texture2D" uid="uid://b4cdlmveaph7g" path="res://Ressources/UI principal/Ligne 156.svg" id="6_433s2"]
 
 [sub_resource type="Theme" id="Theme_cosb2"]
 default_font_size = 42
@@ -19,6 +22,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(270, 481.75)
+scale = Vector2(0.56875, 0.47825)
+texture = ExtResource("1_55w1k")
+
 [node name="TopBar" parent="." instance=ExtResource("1_3l5an")]
 layout_mode = 1
 
@@ -30,15 +38,48 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -169.0
-offset_top = -320.0
+offset_top = -343.0
 offset_right = 169.0
-offset_bottom = -132.0
+offset_bottom = -155.0
 grow_horizontal = 2
 grow_vertical = 0
 texture = ExtResource("2_gjk4d")
 expand_mode = 1
 
 [node name="TOUCH TO" type="Label" parent="PlayButton"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 8.0
+offset_right = -9.0
+offset_bottom = -111.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_cosb2")
+text = "touchtotrad"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="PLAY" type="Label" parent="PlayButton"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 47.0
+offset_right = -8.0
+offset_bottom = -27.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_cak3w")
+text = "playtrad"
+horizontal_alignment = 1
+
+[node name="TOUCH TO2" type="Label" parent="PlayButton"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -54,7 +95,7 @@ text = "TOUCH TO"
 horizontal_alignment = 1
 vertical_alignment = 2
 
-[node name="PLAY" type="Label" parent="PlayButton"]
+[node name="PLAY2" type="Label" parent="PlayButton"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -68,3 +109,30 @@ grow_vertical = 2
 theme = SubResource("Theme_cak3w")
 text = "PLAY"
 horizontal_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_top = -119.0
+offset_right = 13.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("5_gcvtq")
+
+[node name="TextureRect" type="TextureRect" parent="TextureRect"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.33
+anchor_top = 0.944
+anchor_right = 0.33
+anchor_bottom = 0.944
+offset_left = -19.78
+offset_top = -117.0
+offset_right = 20.22
+offset_bottom = 15.0
+texture = ExtResource("6_433s2")
