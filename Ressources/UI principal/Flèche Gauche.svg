@@ -1,0 +1,15 @@
+<svg id="Flèche_Gauche" data-name="Flèche Gauche" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="11.419" height="23" viewBox="0 0 11.419 23">
+  <defs>
+    <linearGradient id="linear-gradient" x1="-0.105" y1="1.544" x2="0.956" y2="0.166" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#d83522"/>
+      <stop offset="0.494" stop-color="#fca02b"/>
+      <stop offset="0.619" stop-color="#ffab12"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <g id="Polygone_1" data-name="Polygone 1" transform="translate(0 23) rotate(-90)" fill="url(#linear-gradient)">
+    <path d="M 22.75736618041992 11.31894302368164 L 0.2426335960626602 11.31894302368164 L 11.5 0.1409260034561157 L 22.75736618041992 11.31894302368164 Z" stroke="none"/>
+    <path d="M 11.5 0.2818489074707031 L 0.4852676391601562 11.21894264221191 L 22.51473236083984 11.21894264221191 L 11.5 0.2818489074707031 M 11.5 2.86102294921875e-06 L 23 11.41894245147705 L 0 11.41894245147705 L 11.5 2.86102294921875e-06 Z" stroke="none" fill="#d83522"/>
+  </g>
+  <path id="Tracé_309" data-name="Tracé 309" d="M1.5,1.547c.713,0,1.784-.977,1.427-1.3a4.29,4.29,0,0,0-2.854,0C-.286.57.784,1.547,1.5,1.547Z" transform="translate(10.08 3.502) rotate(90)" fill="#fff"/>
+</svg>
