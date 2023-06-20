@@ -1,0 +1,222 @@
+[gd_scene load_steps=12 format=3 uid="uid://xva2p6i3s67"]
+
+[ext_resource type="Texture2D" uid="uid://2f4bumvnqf6s" path="res://Ressources/settingsPopUp/Composant 23 – 2@3x.png" id="1_fidu3"]
+[ext_resource type="Texture2D" uid="uid://snwaco7s4ede" path="res://Ressources/settingsPopUp/Fichier 1@3x.png" id="2_ba5ek"]
+[ext_resource type="FontFile" uid="uid://cl62h5m1xi3ux" path="res://Ressources/fonts/Outfit-Black.ttf" id="2_p4xx5"]
+[ext_resource type="Texture2D" uid="uid://bpof5jd46kvvy" path="res://Ressources/settingsPopUp/Composant 22 – 6.svg" id="3_drv11"]
+[ext_resource type="Texture2D" uid="uid://ohiaiivpwnsu" path="res://Ressources/settingsPopUp/Composant 24 – 1@3x.png" id="4_gp21p"]
+[ext_resource type="Texture2D" uid="uid://ba44hpccjdcl3" path="res://Ressources/settingsPopUp/Composant 18 – 21.svg" id="5_xic2f"]
+
+[sub_resource type="Theme" id="Theme_2v0ul"]
+default_font = ExtResource("2_p4xx5")
+
+[sub_resource type="LabelSettings" id="LabelSettings_ncjna"]
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_0h2sg"]
+font = ExtResource("2_p4xx5")
+font_size = 21
+
+[sub_resource type="LabelSettings" id="LabelSettings_4e868"]
+font = ExtResource("2_p4xx5")
+font_size = 22
+
+[sub_resource type="LabelSettings" id="LabelSettings_6hikq"]
+font = ExtResource("2_p4xx5")
+font_size = 22
+
+[node name="PopUp" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.588235)
+
+[node name="MainRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -250.0
+offset_right = 250.0
+offset_bottom = 380.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_fidu3")
+expand_mode = 1
+
+[node name="Panda" type="TextureRect" parent="MainRect"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -90.0
+offset_top = -125.0
+offset_right = 90.0
+offset_bottom = 6.0
+grow_horizontal = 2
+texture = ExtResource("2_ba5ek")
+expand_mode = 1
+
+[node name="SettingsLabel" type="Label" parent="MainRect"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -87.5
+offset_top = 15.0
+offset_right = 87.5
+offset_bottom = 63.5
+grow_horizontal = 2
+theme = SubResource("Theme_2v0ul")
+text = "Settings
+"
+label_settings = SubResource("LabelSettings_ncjna")
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="ExitButton" type="TextureButton" parent="MainRect"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -53.0
+offset_top = 23.0
+offset_right = -24.0
+offset_bottom = 52.0
+grow_horizontal = 0
+texture_normal = ExtResource("3_drv11")
+stretch_mode = 0
+flip_h = true
+
+[node name="PlayStoreButton" type="TextureButton" parent="MainRect"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -202.5
+offset_top = 95.0
+offset_right = 202.5
+offset_bottom = 195.0
+grow_horizontal = 2
+texture_normal = ExtResource("4_gp21p")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="LabelMusic" type="Label" parent="MainRect"]
+layout_mode = 2
+offset_left = 95.0
+offset_top = 213.0
+offset_right = 150.0
+offset_bottom = 242.0
+text = "Music"
+label_settings = SubResource("LabelSettings_0h2sg")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicOn" type="TextureButton" parent="MainRect"]
+layout_mode = 1
+offset_left = 38.0
+offset_top = 247.0
+offset_right = 122.0
+offset_bottom = 294.0
+texture_normal = ExtResource("5_xic2f")
+stretch_mode = 0
+
+[node name="LabelMusicOn" type="Label" parent="MainRect/MusicOn"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "ON"
+label_settings = SubResource("LabelSettings_4e868")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicOff" type="TextureButton" parent="MainRect"]
+layout_mode = 1
+offset_left = 136.0
+offset_top = 247.0
+offset_right = 220.0
+offset_bottom = 294.0
+texture_normal = ExtResource("5_xic2f")
+stretch_mode = 0
+
+[node name="LabelMusicOff" type="Label" parent="MainRect/MusicOff"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "OFF"
+label_settings = SubResource("LabelSettings_6hikq")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelSFX" type="Label" parent="MainRect"]
+offset_left = 322.0
+offset_top = 213.0
+offset_right = 379.0
+offset_bottom = 243.0
+text = "SFX
+"
+label_settings = SubResource("LabelSettings_0h2sg")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SFXOn" type="TextureButton" parent="MainRect"]
+offset_left = 265.0
+offset_top = 247.0
+offset_right = 349.0
+offset_bottom = 294.0
+texture_normal = ExtResource("5_xic2f")
+stretch_mode = 0
+
+[node name="LabelSFXOn" type="Label" parent="MainRect/SFXOn"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "ON"
+label_settings = SubResource("LabelSettings_4e868")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SFXOff" type="TextureButton" parent="MainRect"]
+offset_left = 363.0
+offset_top = 247.0
+offset_right = 447.0
+offset_bottom = 294.0
+texture_normal = ExtResource("5_xic2f")
+stretch_mode = 0
+
+[node name="LabelSFXOff" type="Label" parent="MainRect/SFXOff"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "OFF"
+label_settings = SubResource("LabelSettings_6hikq")
+horizontal_alignment = 1
+vertical_alignment = 1
