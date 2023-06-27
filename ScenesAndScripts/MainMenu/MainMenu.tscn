@@ -29,40 +29,6 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(1019, 481.75)
-scale = Vector2(0.56875, 0.47825)
-texture = ExtResource("1_55w1k")
-
-<<<<<<< Updated upstream
-[node name="TopBar" parent="." instance=ExtResource("1_3l5an")]
-layout_mode = 1
-
-[node name="PlayButton" type="TextureButton" parent="."]
-layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -169.0
-offset_top = -343.0
-offset_right = 169.0
-offset_bottom = -155.0
-grow_horizontal = 2
-grow_vertical = 0
-texture_normal = ExtResource("2_gjk4d")
-stretch_mode = 0
-
-[node name="TOUCH TO" type="Label" parent="PlayButton"]
-visible = false
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 6.0
-offset_top = 8.0
-=======
-[node name="Sprite2D" type="Sprite2D" parent="."]
 visible = false
 position = Vector2(1019, 481.75)
 scale = Vector2(0.56875, 0.47825)
@@ -319,7 +285,6 @@ offset_bottom = -5.0
 grow_horizontal = 2
 grow_vertical = 0
 flat = true
->>>>>>> Stashed changes
 offset_right = -9.0
 offset_bottom = -111.0
 grow_horizontal = 2
