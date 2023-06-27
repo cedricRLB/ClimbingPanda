@@ -2,9 +2,7 @@ extends Control
 
 
 func _ready():
-	$Coins/CoinTag.text = str(Balance.getCoins())
+	$Coins/CoinTag.text = Misc.formatPrice(Balance.getCoins())
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
-	pass
+func _achat():
+	$Coins/CoinTag.text = Misc.formatPrice(Balance.getCoins())
