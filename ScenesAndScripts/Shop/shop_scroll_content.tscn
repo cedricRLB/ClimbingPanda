@@ -1,0 +1,82 @@
+[gd_scene load_steps=7 format=3 uid="uid://cuafumtisdyuq"]
+
+[ext_resource type="Texture2D" uid="uid://dr84j8gw1e5hw" path="res://Ressources/img/Shop/Groupe 45@3x.png" id="1_8qnic"]
+[ext_resource type="FontFile" uid="uid://ci2tmubx8av7v" path="res://Ressources/fonts/Outfit-Bold.ttf" id="2_87ywm"]
+[ext_resource type="PackedScene" uid="uid://cqp5amvym5cae" path="res://ScenesAndScripts/Shop/components/item_list.tscn" id="3_cql20"]
+[ext_resource type="FontFile" uid="uid://570r6tavonmq" path="res://Ressources/fonts/Outfit-Light.ttf" id="3_mhet7"]
+
+[sub_resource type="Theme" id="Theme_dpjcc"]
+default_font = ExtResource("2_87ywm")
+
+[sub_resource type="Theme" id="Theme_bkr5n"]
+default_font = ExtResource("3_mhet7")
+
+[node name="ShopScrollContent" type="Control"]
+custom_minimum_size = Vector2(540, 1000)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 2040.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PremiumHeader" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(400, 200)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 200.0
+offset_right = 200.0
+offset_bottom = 400.0
+grow_horizontal = 2
+texture = ExtResource("1_8qnic")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="PremiumHeader"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -156.0
+offset_top = 22.0
+offset_right = 156.0
+offset_bottom = 76.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_dpjcc")
+theme_type_variation = &"HeaderMedium"
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "PremiumChestTrad"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -164.0
+offset_top = 390.0
+offset_right = 164.0
+offset_bottom = 466.0
+grow_horizontal = 2
+theme = SubResource("Theme_bkr5n")
+text = "warningChestTrad"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="ItemList" parent="." instance=ExtResource("3_cql20")]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.0
+offset_top = 470.0
+offset_bottom = 470.0
+grow_vertical = 1
