@@ -1,0 +1,82 @@
+[gd_scene load_steps=7 format=3 uid="uid://bul0o3j7g07n5"]
+
+[ext_resource type="Texture2D" uid="uid://c0pue41kdugpt" path="res://Ressources/UI Crates/Composant 14 – 7@3x.png" id="1_fvnt2"]
+[ext_resource type="Texture2D" uid="uid://crw2gxmr3h837" path="res://Ressources/UI Crates/Composant 26 – 1@3x.png" id="2_vr7jo"]
+[ext_resource type="Texture2D" uid="uid://du638fc64g3fj" path="res://Ressources/UI Crates/Composant 22 – 9.svg" id="3_n2dwj"]
+[ext_resource type="FontFile" uid="uid://ci2tmubx8av7v" path="res://Ressources/fonts/Outfit-Bold.ttf" id="4_w84c1"]
+[ext_resource type="PackedScene" uid="uid://cnv2esj0vb6r5" path="res://ScenesAndScripts/components/TopBar.tscn" id="5_j8sxj"]
+
+[sub_resource type="Theme" id="Theme_2g3d3"]
+default_font = ExtResource("4_w84c1")
+default_font_size = 42
+
+[node name="PopUpShop" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -199.5
+offset_top = -282.0
+offset_right = 199.5
+offset_bottom = 282.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_fvnt2")
+expand_mode = 1
+
+[node name="TextureButton" type="TextureButton" parent="TextureRect"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.119
+anchor_top = 0.074
+anchor_right = 0.119
+anchor_bottom = 0.074
+offset_left = -13.981
+offset_top = -13.736
+offset_right = 14.019
+offset_bottom = 14.264
+texture_normal = ExtResource("2_vr7jo")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TextureButton2" type="TextureButton" parent="TextureRect"]
+layout_mode = 0
+offset_left = 338.5
+offset_top = 28.0
+offset_right = 366.5
+offset_bottom = 56.0
+texture_normal = ExtResource("3_n2dwj")
+stretch_mode = 0
+
+[node name="TextEdit" type="Label" parent="TextureRect"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.501
+anchor_top = 0.007
+anchor_right = 0.501
+anchor_bottom = 0.007
+offset_left = -99.399
+offset_top = 0.0519998
+offset_right = 99.601
+offset_bottom = 112.052
+theme = SubResource("Theme_2g3d3")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/line_spacing = -18
+text = "commonchesttrad"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="TopBar" parent="." instance=ExtResource("5_j8sxj")]
+layout_mode = 1
