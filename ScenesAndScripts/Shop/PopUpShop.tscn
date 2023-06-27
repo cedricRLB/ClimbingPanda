@@ -18,7 +18,28 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TopBar" parent="." instance=ExtResource("5_j8sxj")]
+layout_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.392157)
+
+[node name="Button" type="Button" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="FondPopUp" type="TextureRect" parent="."]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -34,7 +55,7 @@ grow_vertical = 2
 texture = ExtResource("1_fvnt2")
 expand_mode = 1
 
-[node name="TextureButton" type="TextureButton" parent="TextureRect"]
+[node name="InfoButton" type="TextureButton" parent="FondPopUp"]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.119
@@ -49,7 +70,7 @@ texture_normal = ExtResource("2_vr7jo")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="TextureButton2" type="TextureButton" parent="TextureRect"]
+[node name="QuitButton" type="TextureButton" parent="FondPopUp"]
 layout_mode = 0
 offset_left = 338.5
 offset_top = 28.0
@@ -58,7 +79,7 @@ offset_bottom = 56.0
 texture_normal = ExtResource("3_n2dwj")
 stretch_mode = 0
 
-[node name="TextEdit" type="Label" parent="TextureRect"]
+[node name="TextEdit" type="Label" parent="FondPopUp"]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.501
@@ -73,10 +94,7 @@ theme = SubResource("Theme_2g3d3")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_offset_y = 3
 theme_override_constants/line_spacing = -18
-text = "commonchesttrad"
+text = "COMMON CHEST"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
-
-[node name="TopBar" parent="." instance=ExtResource("5_j8sxj")]
-layout_mode = 1
