@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 Balance="*res://DataSystem/DataClasses/Balance.gd"
 Profile="*res://DataSystem/DataClasses/Profile.gd"
 Skins="*res://DataSystem/DataClasses/Skins.gd"
+Misc="*res://DataSystem/misc/misc.gd"
 
 [display]
 
