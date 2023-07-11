@@ -41,5 +41,5 @@ theme = SubResource("Theme_kp6qr")
 horizontal_scroll_mode = 0
 
 [node name="inventory_scroll" parent="ScrollContainer" instance=ExtResource("2_3iwh3")]
-custom_minimum_size = Vector2(540, 0)
+custom_minimum_size = Vector2(540, 5000)
 layout_mode = 2
