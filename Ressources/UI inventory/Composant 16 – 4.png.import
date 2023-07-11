@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtwr563b3y3aa"
-path="res://.godot/imported/a summary of all the skins you have collected so far.svg-5ffba036ea1d8c8423affc0e77740f27.ctex"
+uid="uid://b6074u1ke34nc"
+path="res://.godot/imported/Composant 16 – 4.png-bbdeb4107cd453b9259eaafb56d672b1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Ressources/UI inventory/a summary of all the skins you have collected so far.svg"
-dest_files=["res://.godot/imported/a summary of all the skins you have collected so far.svg-5ffba036ea1d8c8423affc0e77740f27.ctex"]
+source_file="res://Ressources/UI inventory/Composant 16 – 4.png"
+dest_files=["res://.godot/imported/Composant 16 – 4.png-bbdeb4107cd453b9259eaafb56d672b1.ctex"]
 
 [params]
 
@@ -32,6 +32,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false

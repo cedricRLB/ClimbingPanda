@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cby7obsp0klb0"
-path="res://.godot/imported/Groupe 29.svg-364b2a81f46b7d33270d8e0b63c0aeb2.ctex"
+uid="uid://btr587g1ebwun"
+path="res://.godot/imported/Groupe 26.png-faaa4bbe9713cf575a9a7307a50bac7b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Ressources/UI inventory/Groupe 29.svg"
-dest_files=["res://.godot/imported/Groupe 29.svg-364b2a81f46b7d33270d8e0b63c0aeb2.ctex"]
+source_file="res://Ressources/UI inventory/Groupe 26.png"
+dest_files=["res://.godot/imported/Groupe 26.png-faaa4bbe9713cf575a9a7307a50bac7b.ctex"]
 
 [params]
 
@@ -32,6 +32,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false
