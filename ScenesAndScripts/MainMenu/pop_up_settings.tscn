@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://xva2p6i3s67"]
+[gd_scene load_steps=14 format=3 uid="uid://xva2p6i3s67"]
 
 [ext_resource type="Texture2D" uid="uid://2f4bumvnqf6s" path="res://Ressources/settingsPopUp/Composant 23 – 2@3x.png" id="1_fidu3"]
 [ext_resource type="Texture2D" uid="uid://snwaco7s4ede" path="res://Ressources/settingsPopUp/Fichier 1@3x.png" id="2_ba5ek"]
@@ -15,7 +15,7 @@ font_size = 32
 
 [sub_resource type="LabelSettings" id="LabelSettings_0h2sg"]
 font = ExtResource("2_p4xx5")
-font_size = 21
+font_size = 23
 
 [sub_resource type="LabelSettings" id="LabelSettings_4e868"]
 font = ExtResource("2_p4xx5")
@@ -24,6 +24,14 @@ font_size = 22
 [sub_resource type="LabelSettings" id="LabelSettings_6hikq"]
 font = ExtResource("2_p4xx5")
 font_size = 22
+
+[sub_resource type="LabelSettings" id="LabelSettings_ygn6n"]
+font = ExtResource("2_p4xx5")
+font_size = 23
+
+[sub_resource type="LabelSettings" id="LabelSettings_5knh8"]
+font = ExtResource("2_p4xx5")
+font_size = 19
 
 [node name="PopUp" type="Control"]
 layout_mode = 3
@@ -50,9 +58,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -250.0
-offset_top = -250.0
+offset_top = -263.0
 offset_right = 250.0
-offset_bottom = 380.0
+offset_bottom = 367.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_fidu3")
@@ -120,9 +128,9 @@ stretch_mode = 0
 [node name="LabelMusic" type="Label" parent="MainRect"]
 layout_mode = 2
 offset_left = 95.0
-offset_top = 213.0
-offset_right = 150.0
-offset_bottom = 242.0
+offset_top = 211.0
+offset_right = 158.0
+offset_bottom = 243.0
 text = "Music"
 label_settings = SubResource("LabelSettings_0h2sg")
 horizontal_alignment = 1
@@ -171,8 +179,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="LabelSFX" type="Label" parent="MainRect"]
+layout_mode = 0
 offset_left = 322.0
-offset_top = 213.0
+offset_top = 211.0
 offset_right = 379.0
 offset_bottom = 243.0
 text = "SFX
@@ -182,6 +191,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="SFXOn" type="TextureButton" parent="MainRect"]
+layout_mode = 0
 offset_left = 265.0
 offset_top = 247.0
 offset_right = 349.0
@@ -202,6 +212,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="SFXOff" type="TextureButton" parent="MainRect"]
+layout_mode = 0
 offset_left = 363.0
 offset_top = 247.0
 offset_right = 447.0
@@ -220,3 +231,154 @@ text = "OFF"
 label_settings = SubResource("LabelSettings_6hikq")
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="LabelLanguage" type="Label" parent="MainRect"]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 312.0
+offset_right = 186.0
+offset_bottom = 344.0
+text = "Language"
+label_settings = SubResource("LabelSettings_ygn6n")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonLanguage" type="TextureButton" parent="MainRect"]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 345.0
+offset_right = 218.0
+offset_bottom = 385.0
+
+[node name="LabelCurrentLanguage" type="Label" parent="MainRect/ButtonLanguage"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "ENGLISH
+"
+label_settings = SubResource("LabelSettings_5knh8")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelName" type="Label" parent="MainRect"]
+offset_left = 300.0
+offset_top = 312.0
+offset_right = 398.0
+offset_bottom = 344.0
+text = "Name
+"
+label_settings = SubResource("LabelSettings_ygn6n")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonName" type="TextureButton" parent="MainRect"]
+offset_left = 266.0
+offset_top = 343.0
+offset_right = 446.0
+offset_bottom = 383.0
+
+[node name="LabelChangeName" type="Label" parent="MainRect/ButtonName"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.25
+anchor_right = 2.25
+anchor_bottom = 1.0
+offset_left = -225.0
+offset_right = -225.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "CHANGE NAME
+"
+label_settings = SubResource("LabelSettings_5knh8")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="ButtonLanguage2" type="TextureButton" parent="MainRect"]
+offset_left = 38.0
+offset_top = 459.0
+offset_right = 218.0
+offset_bottom = 499.0
+
+[node name="LabelCurrentLanguage" type="Label" parent="MainRect/ButtonLanguage2"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.025
+anchor_right = 1.0
+anchor_bottom = 1.025
+grow_horizontal = 2
+grow_vertical = 2
+text = "HELP AND SUPPORT
+"
+label_settings = SubResource("LabelSettings_5knh8")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="ButtonLanguage3" type="TextureButton" parent="MainRect"]
+offset_left = 37.0
+offset_top = 516.0
+offset_right = 217.0
+offset_bottom = 556.0
+
+[node name="LabelCurrentLanguage" type="Label" parent="MainRect/ButtonLanguage3"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.025
+anchor_right = 1.0
+anchor_bottom = 1.025
+grow_horizontal = 2
+grow_vertical = 2
+text = "TERMS OF SERVICE
+"
+label_settings = SubResource("LabelSettings_5knh8")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="ButtonLanguage4" type="TextureButton" parent="MainRect"]
+offset_left = 245.0
+offset_top = 517.0
+offset_right = 425.0
+offset_bottom = 557.0
+
+[node name="LabelCurrentLanguage" type="Label" parent="MainRect/ButtonLanguage4"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.1
+anchor_top = 0.025
+anchor_right = 1.1
+anchor_bottom = 1.025
+grow_horizontal = 2
+grow_vertical = 2
+text = "CREDITS
+"
+label_settings = SubResource("LabelSettings_5knh8")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="ButtonLanguage5" type="TextureButton" parent="MainRect"]
+offset_left = 266.0
+offset_top = 460.0
+offset_right = 446.0
+offset_bottom = 500.0
+
+[node name="LabelCurrentLanguage" type="Label" parent="MainRect/ButtonLanguage5"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.025
+anchor_right = 1.0
+anchor_bottom = 1.025
+grow_horizontal = 2
+grow_vertical = 2
+text = "PRIVACY
+"
+label_settings = SubResource("LabelSettings_5knh8")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
