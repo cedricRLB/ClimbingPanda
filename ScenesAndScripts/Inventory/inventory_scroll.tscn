@@ -1,0 +1,74 @@
+[gd_scene load_steps=5 format=3 uid="uid://y27rugb1nmk5"]
+
+[ext_resource type="Texture2D" uid="uid://kuphxg0scjyj" path="res://Ressources/UI inventory/Groupe 37.png" id="1_4x2oh"]
+[ext_resource type="FontFile" uid="uid://0mkkl66gjf15" path="res://Ressources/fonts/Outfit-Black.ttf" id="2_aacj2"]
+[ext_resource type="Texture2D" uid="uid://dx6qvk4mep2n2" path="res://Ressources/UI inventory/Fichier 1.png" id="3_3tdva"]
+
+[sub_resource type="Theme" id="Theme_357gt"]
+default_font = ExtResource("2_aacj2")
+default_font_size = 30
+
+[node name="inventory_scroll" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 1628.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Skin collection" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -239.0
+offset_top = 255.0
+offset_right = 235.0
+offset_bottom = 384.0
+grow_horizontal = 2
+texture = ExtResource("1_4x2oh")
+
+[node name="Label" type="Label" parent="Skin collection"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -136.0
+offset_top = 29.0
+offset_right = 139.0
+offset_bottom = 70.0
+grow_horizontal = 2
+theme = SubResource("Theme_357gt")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 3
+text = "SKIN COLLECTION"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="panda" type="TextureRect" parent="Skin collection"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -97.5
+offset_top = -121.0
+offset_right = 97.5
+offset_bottom = 22.0
+grow_horizontal = 2
+texture = ExtResource("3_3tdva")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -122.0
+offset_top = 345.0
+offset_right = 122.0
+offset_bottom = 397.0
+grow_horizontal = 2
+text = "a summary of all the skins you have collected so far"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
