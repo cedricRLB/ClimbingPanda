@@ -13,6 +13,7 @@ func setProgress(val):
 	$ColorRect/TextureProgressBar.value = val;
 
 func Appear():
+	$ColorRect.show()
 	$AnimationPlayer.play("Appear")
 
 func Disapear():
@@ -39,5 +40,4 @@ func _process(delta):
 
 
 func _on_timer_timeout():
-	pass
-	#self.queue_free()
+	$ColorRect.hide()

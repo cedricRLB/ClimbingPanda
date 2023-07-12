@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://cjku2g8t17w0k"]
 
-[ext_resource type="PackedScene" uid="uid://cuafumtisdyuq" path="res://ScenesAndScripts/Shop/shop_scroll_content.tscn" id="2_8m0u0"]
+[ext_resource type="PackedScene" uid="uid://05i7dpip520x" path="res://ScenesAndScripts/Shop/shop_scroll_content.tscn" id="2_8m0u0"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_juyn8"]
 
@@ -31,5 +31,5 @@ horizontal_scroll_mode = 0
 vertical_scroll_mode = 2
 
 [node name="ShopScrollContent" parent="ScrollContainer" instance=ExtResource("2_8m0u0")]
-custom_minimum_size = Vector2(540, 3000)
 layout_mode = 2
+mouse_filter = 1

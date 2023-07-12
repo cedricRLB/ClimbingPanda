@@ -1,6 +1,17 @@
-[gd_scene load_steps=2 format=3 uid="uid://tg1eo1pt2irt"]
+[gd_scene load_steps=11 format=3 uid="uid://hi5fkn47rj7v"]
 
 [ext_resource type="Script" path="res://ScenesAndScripts/components/Navbar.gd" id="1_467sg"]
+[ext_resource type="Texture2D" uid="uid://d0k4o7c13mmp" path="res://Ressources/UI principal/navBar.png" id="2_xa6k8"]
+[ext_resource type="Texture2D" uid="uid://c0p0h43rs58qk" path="res://Ressources/UI principal/Coffre.svg" id="3_lhi4i"]
+[ext_resource type="Texture2D" uid="uid://cx4v6sbosq1lk" path="res://Ressources/UI principal/Flèche Droite.svg" id="4_c85vv"]
+[ext_resource type="Texture2D" uid="uid://bd3feeh37f4or" path="res://Ressources/UI principal/Play.svg" id="5_rmeac"]
+[ext_resource type="Texture2D" uid="uid://djktlultiwwgw" path="res://Ressources/UI principal/Flèche Gauche.svg" id="6_a40ba"]
+[ext_resource type="Texture2D" uid="uid://dbabfdsudb1f8" path="res://Ressources/UI principal/Livre.svg" id="7_tv16s"]
+[ext_resource type="Texture2D" uid="uid://b4cdlmveaph7g" path="res://Ressources/UI principal/Ligne 156.svg" id="8_pp4kl"]
+[ext_resource type="Texture2D" uid="uid://v5j8lhob1oic" path="res://Ressources/UI principal/Ligne 157.svg" id="9_r2vka"]
+
+[sub_resource type="Theme" id="Theme_xt0ll"]
+default_font_size = 42
 
 [node name="Navbar" type="Control"]
 layout_mode = 3
@@ -13,91 +24,177 @@ grow_horizontal = 2
 grow_vertical = 0
 script = ExtResource("1_467sg")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="Navbar" type="TextureRect" parent="."]
 layout_mode = 1
-anchors_preset = 15
+anchors_preset = 12
+anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -122.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("2_xa6k8")
+expand_mode = 1
+
+[node name="ButtonCoffre" type="Button" parent="Navbar"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.008
+anchor_right = 0.329
+anchor_bottom = 1.0
+offset_top = 0.0239999
+offset_right = -0.660004
+flat = true
+
+[node name="Coffre" type="TextureRect" parent="Navbar/ButtonCoffre"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.5
+offset_top = -22.0
+offset_right = 30.5
+offset_bottom = 22.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.239216, 0.239216, 0.239216, 1)
+texture = ExtResource("3_lhi4i")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="ArrowChest" type="TextureRect" parent="Navbar/ButtonCoffre"]
 layout_mode = 1
-anchors_preset = 15
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -37.0
+offset_top = -12.5
+offset_right = -12.0
+offset_bottom = 12.5
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("4_c85vv")
+
+[node name="ButtonPlay" type="Button" parent="Navbar"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.332
+anchor_top = 0.008
+anchor_right = 0.677
+anchor_bottom = 1.0
+offset_left = -0.279999
+offset_top = 0.0239999
+offset_right = -0.579987
+flat = true
+
+[node name="Play" type="TextureRect" parent="Navbar/ButtonPlay"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -24.5
+offset_top = -86.0
+offset_right = 19.5
+offset_bottom = -21.0
+texture = ExtResource("5_rmeac")
+
+[node name="ArrowPlay1" type="TextureRect" parent="Navbar/ButtonPlay"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -36.0
+offset_top = -12.5
+offset_right = -11.0
+offset_bottom = 12.5
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("4_c85vv")
+
+[node name="ArrowPlay2" type="TextureRect" parent="Navbar/ButtonPlay"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 10.0
+offset_top = -12.5
+offset_right = 35.0
+offset_bottom = 12.5
+grow_vertical = 2
+texture = ExtResource("6_a40ba")
+
+[node name="ButtonLivre" type="Button" parent="Navbar"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.678
+anchor_top = 0.008
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -0.120026
+offset_top = 0.0239999
 grow_horizontal = 2
 grow_vertical = 2
+theme = SubResource("Theme_xt0ll")
+flat = true
 
-[node name="OpenCTR" type="Control" parent="HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="ColorRect" type="ColorRect" parent="HBoxContainer/OpenCTR"]
+[node name="Livre" type="TextureRect" parent="Navbar/ButtonLivre"]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -22.5
+offset_top = -23.5
+offset_right = 22.5
+offset_bottom = 23.5
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(1, 0, 1, 1)
+texture = ExtResource("7_tv16s")
 
-[node name="OpenBTN" type="Button" parent="HBoxContainer/OpenCTR"]
+[node name="ArrowInventory" type="TextureRect" parent="Navbar/ButtonLivre"]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 10.0
+offset_top = -12.5
+offset_right = 35.0
+offset_bottom = 12.5
 grow_vertical = 2
+texture = ExtResource("6_a40ba")
 
-[node name="PlayCTR" type="Control" parent="HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="ColorRect" type="ColorRect" parent="HBoxContainer/PlayCTR"]
+[node name="SeparationGauche2" type="TextureRect" parent="Navbar"]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(1, 0, 0, 1)
+anchors_preset = -1
+anchor_left = 0.33
+anchor_top = 0.944
+anchor_right = 0.33
+anchor_bottom = 0.944
+offset_left = -20.2
+offset_top = -125.168
+offset_right = 19.8
+offset_bottom = 73.832
+texture = ExtResource("8_pp4kl")
 
-[node name="PlayBTN" type="Button" parent="HBoxContainer/PlayCTR"]
+[node name="SeparationDroit2" type="TextureRect" parent="Navbar"]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+anchors_preset = -1
+anchor_left = 0.677
+anchor_top = 0.952
+anchor_right = 0.677
+anchor_bottom = 0.952
+offset_left = -20.58
+offset_top = -126.144
+offset_right = 19.42
+offset_bottom = 79.856
+texture = ExtResource("9_r2vka")
 
-[node name="CollectCTR" type="Control" parent="HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="ColorRect" type="ColorRect" parent="HBoxContainer/CollectCTR"]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(1, 1, 0, 1)
-
-[node name="CollectBTN" type="Button" parent="HBoxContainer/CollectCTR"]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Timer" type="Timer" parent="."]
-wait_time = 0.1
-one_shot = true
-
-[connection signal="pressed" from="HBoxContainer/OpenCTR/OpenBTN" to="." method="_on_open_btn_pressed"]
-[connection signal="pressed" from="HBoxContainer/PlayCTR/PlayBTN" to="." method="_on_play_btn_pressed"]
-[connection signal="pressed" from="HBoxContainer/CollectCTR/CollectBTN" to="." method="_on_collect_btn_pressed"]
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="Navbar/ButtonCoffre" to="." method="_on_button_coffre_pressed"]
+[connection signal="pressed" from="Navbar/ButtonPlay" to="." method="_on_button_play_pressed"]
+[connection signal="pressed" from="Navbar/ButtonLivre" to="." method="_on_button_livre_pressed"]

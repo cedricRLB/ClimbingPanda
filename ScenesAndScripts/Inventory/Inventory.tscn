@@ -1,6 +1,5 @@
-[gd_scene load_steps=6 format=3 uid="uid://d21qemo2f2xso"]
+[gd_scene load_steps=5 format=3 uid="uid://d21qemo2f2xso"]
 
-[ext_resource type="PackedScene" uid="uid://cnv2esj0vb6r5" path="res://ScenesAndScripts/components/TopBar.tscn" id="1_hulgl"]
 [ext_resource type="PackedScene" uid="uid://y27rugb1nmk5" path="res://ScenesAndScripts/Inventory/inventory_scroll.tscn" id="2_3iwh3"]
 
 [sub_resource type="ImageTexture" id="ImageTexture_1ervp"]
@@ -24,9 +23,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TopBar" parent="." instance=ExtResource("1_hulgl")]
-layout_mode = 1
-
 [node name="ScrollContainer" type="ScrollContainer" parent="."]
 layout_mode = 1
 anchors_preset = 13
@@ -41,5 +37,6 @@ theme = SubResource("Theme_kp6qr")
 horizontal_scroll_mode = 0
 
 [node name="inventory_scroll" parent="ScrollContainer" instance=ExtResource("2_3iwh3")]
-custom_minimum_size = Vector2(540, 5000)
+custom_minimum_size = Vector2(540, 1400)
 layout_mode = 2
+mouse_filter = 1

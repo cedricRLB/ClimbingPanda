@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=3 uid="uid://cuafumtisdyuq"]
+[gd_scene load_steps=14 format=3 uid="uid://05i7dpip520x"]
 
 [ext_resource type="Texture2D" uid="uid://bafj5wgoj62hh" path="res://Ressources/img/Shop/Groupe 45.png" id="1_h3nej"]
 [ext_resource type="FontFile" uid="uid://ci2tmubx8av7v" path="res://Ressources/fonts/Outfit-Bold.ttf" id="2_87ywm"]
@@ -24,12 +24,12 @@ default_font = ExtResource("7_5elb0")
 default_font_size = 22
 
 [node name="ShopScrollContent" type="Control"]
-custom_minimum_size = Vector2(540, 1000)
+custom_minimum_size = Vector2(540, 1900)
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_bottom = 2040.0
+offset_bottom = 940.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -92,6 +92,7 @@ anchor_bottom = 0.0
 offset_top = 470.0
 offset_bottom = 470.0
 grow_vertical = 1
+mouse_filter = 1
 
 [node name="PremiumHeader2" type="TextureRect" parent="."]
 custom_minimum_size = Vector2(400, 200)
@@ -159,6 +160,7 @@ alignment = 1
 [node name="Pannel" type="TextureButton" parent="HBoxContainer"]
 custom_minimum_size = Vector2(150, 220)
 layout_mode = 2
+mouse_filter = 1
 texture_normal = ExtResource("6_qmq61")
 ignore_texture_size = true
 stretch_mode = 0
@@ -252,6 +254,7 @@ autowrap_mode = 2
 [node name="Pannel2" type="TextureButton" parent="HBoxContainer"]
 custom_minimum_size = Vector2(150, 220)
 layout_mode = 2
+mouse_filter = 1
 texture_normal = ExtResource("6_qmq61")
 ignore_texture_size = true
 stretch_mode = 0
@@ -345,6 +348,7 @@ autowrap_mode = 2
 [node name="Pannel3" type="TextureButton" parent="HBoxContainer"]
 custom_minimum_size = Vector2(150, 220)
 layout_mode = 2
+mouse_filter = 1
 texture_normal = ExtResource("6_qmq61")
 ignore_texture_size = true
 stretch_mode = 0

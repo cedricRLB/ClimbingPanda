@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://br2ofpgo0fvsm"
-path="res://.godot/imported/FONDJEUTEMPO.png-5a245beda65ed19a981cf9de31f68c7e.ctex"
+uid="uid://dnxk311t204em"
+path="res://.godot/imported/Groupe 54.png-e4ca7f714520570497f83e06e8a136b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Ressources/UI principal/FONDJEUTEMPO.png"
-dest_files=["res://.godot/imported/FONDJEUTEMPO.png-5a245beda65ed19a981cf9de31f68c7e.ctex"]
+source_file="res://Ressources/img/backgrounds/Groupe 54.png"
+dest_files=["res://.godot/imported/Groupe 54.png-e4ca7f714520570497f83e06e8a136b7.ctex"]
 
 [params]
 
