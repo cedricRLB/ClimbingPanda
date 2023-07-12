@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="141" height="37" viewBox="0 0 141 37">
+  <defs>
+    <filter id="SETTINGS" x="0" y="0" width="141" height="37" filterUnits="userSpaceOnUse">
+      <feOffset dy="2" input="SourceAlpha"/>
+      <feGaussianBlur result="blur"/>
+      <feFlood/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#SETTINGS)">
+    <text id="SETTINGS-2" data-name="SETTINGS" transform="translate(141 28)" fill="#fff" font-size="28" font-family="Outfit" font-weight="800"><tspan x="-140" y="0">SETTINGS</tspan></text>
+  </g>
+</svg>

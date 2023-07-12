@@ -1,0 +1,9 @@
+<svg id="Composant_22_6" data-name="Composant 22 – 6" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21">
+  <g id="Rectangle_189" data-name="Rectangle 189" fill="#fa1130" stroke="#000" stroke-width="2">
+    <rect width="21" height="21" rx="3" stroke="none"/>
+    <rect x="1" y="1" width="19" height="19" rx="2" fill="none"/>
+  </g>
+  <path id="Rectangle_190" data-name="Rectangle 190" d="M0,0H17a0,0,0,0,1,0,0V7a1,1,0,0,1-1,1H1A1,1,0,0,1,0,7V0A0,0,0,0,1,0,0Z" transform="translate(2 11)" fill="#d1112b"/>
+  <line id="Ligne_129" data-name="Ligne 129" x2="7.375" y2="7.375" transform="translate(6.813 6.813)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="3"/>
+  <line id="Ligne_130" data-name="Ligne 130" y1="7.375" x2="7.375" transform="translate(6.813 6.813)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="3"/>
+</svg>
