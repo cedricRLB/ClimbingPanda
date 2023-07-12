@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3 uid="uid://d21qemo2f2xso"]
+
+[ext_resource type="PackedScene" uid="uid://cnv2esj0vb6r5" path="res://ScenesAndScripts/components/TopBar.tscn" id="1_hulgl"]
+[ext_resource type="PackedScene" uid="uid://y27rugb1nmk5" path="res://ScenesAndScripts/Inventory/inventory_scroll.tscn" id="2_3iwh3"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_1ervp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5b35y"]
+
+[sub_resource type="Theme" id="Theme_kp6qr"]
+VScrollBar/icons/decrement = SubResource("ImageTexture_1ervp")
+VScrollBar/icons/decrement_highlight = SubResource("ImageTexture_1ervp")
+VScrollBar/icons/decrement_pressed = SubResource("ImageTexture_1ervp")
+VScrollBar/icons/increment = SubResource("ImageTexture_1ervp")
+VScrollBar/icons/increment_highlight = SubResource("ImageTexture_1ervp")
+VScrollBar/icons/increment_pressed = SubResource("ImageTexture_1ervp")
+VScrollBar/styles/scroll = SubResource("StyleBoxEmpty_5b35y")
+
+[node name="Inventory" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBar" parent="." instance=ExtResource("1_hulgl")]
+layout_mode = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -271.0
+offset_right = 273.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_kp6qr")
+horizontal_scroll_mode = 0
+
+[node name="inventory_scroll" parent="ScrollContainer" instance=ExtResource("2_3iwh3")]
+custom_minimum_size = Vector2(540, 5000)
+layout_mode = 2
