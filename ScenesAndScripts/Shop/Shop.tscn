@@ -1,7 +1,11 @@
-[gd_scene load_steps=3 format=3 uid="uid://cjku2g8t17w0k"]
+[gd_scene load_steps=4 format=3 uid="uid://cjku2g8t17w0k"]
 
-[ext_resource type="PackedScene" uid="uid://cnv2esj0vb6r5" path="res://ScenesAndScripts/components/TopBar.tscn" id="1_gged5"]
 [ext_resource type="PackedScene" uid="uid://cuafumtisdyuq" path="res://ScenesAndScripts/Shop/shop_scroll_content.tscn" id="2_8m0u0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_juyn8"]
+
+[sub_resource type="Theme" id="Theme_1w07q"]
+VScrollBar/styles/scroll = SubResource("StyleBoxEmpty_juyn8")
 
 [node name="Shop" type="Control"]
 layout_mode = 3
@@ -11,11 +15,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TopBar" parent="." instance=ExtResource("1_gged5")]
-layout_mode = 1
-
 [node name="ScrollContainer" type="ScrollContainer" parent="."]
-custom_minimum_size = Vector2(548, 960)
+custom_minimum_size = Vector2(540, 960)
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -25,7 +26,10 @@ offset_left = -274.0
 offset_right = 274.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = SubResource("Theme_1w07q")
 horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
 
 [node name="ShopScrollContent" parent="ScrollContainer" instance=ExtResource("2_8m0u0")]
+custom_minimum_size = Vector2(540, 3000)
 layout_mode = 2

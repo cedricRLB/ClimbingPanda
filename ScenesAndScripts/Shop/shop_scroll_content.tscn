@@ -1,15 +1,27 @@
-[gd_scene load_steps=7 format=3 uid="uid://cuafumtisdyuq"]
+[gd_scene load_steps=14 format=3 uid="uid://cuafumtisdyuq"]
 
-[ext_resource type="Texture2D" uid="uid://dr84j8gw1e5hw" path="res://Ressources/img/Shop/Groupe 45@3x.png" id="1_8qnic"]
+[ext_resource type="Texture2D" uid="uid://bafj5wgoj62hh" path="res://Ressources/img/Shop/Groupe 45.png" id="1_h3nej"]
 [ext_resource type="FontFile" uid="uid://ci2tmubx8av7v" path="res://Ressources/fonts/Outfit-Bold.ttf" id="2_87ywm"]
 [ext_resource type="PackedScene" uid="uid://cqp5amvym5cae" path="res://ScenesAndScripts/Shop/components/item_list.tscn" id="3_cql20"]
 [ext_resource type="FontFile" uid="uid://570r6tavonmq" path="res://Ressources/fonts/Outfit-Light.ttf" id="3_mhet7"]
+[ext_resource type="Texture2D" uid="uid://5fdx5fqdf6i3" path="res://Ressources/img/Shop/Groupe 46.png" id="5_7jqdp"]
+[ext_resource type="Texture2D" uid="uid://cu6ees4rhhoh7" path="res://Ressources/img/Shop/Groupe 47.png" id="6_qmq61"]
+[ext_resource type="FontFile" uid="uid://0mkkl66gjf15" path="res://Ressources/fonts/Outfit-Black.ttf" id="7_5elb0"]
+[ext_resource type="Texture2D" uid="uid://dx6t8nsb2t46o" path="res://Ressources/img/Shop/Composant 29 – 1.png" id="7_f3h8m"]
+[ext_resource type="Texture2D" uid="uid://b31fh2t84qswp" path="res://Ressources/img/Shop/Composant 30 – 1.png" id="8_xn1f1"]
 
 [sub_resource type="Theme" id="Theme_dpjcc"]
 default_font = ExtResource("2_87ywm")
 
 [sub_resource type="Theme" id="Theme_bkr5n"]
 default_font = ExtResource("3_mhet7")
+
+[sub_resource type="Theme" id="Theme_85haj"]
+default_font = ExtResource("7_5elb0")
+
+[sub_resource type="Theme" id="Theme_ci1h0"]
+default_font = ExtResource("7_5elb0")
+default_font_size = 22
 
 [node name="ShopScrollContent" type="Control"]
 custom_minimum_size = Vector2(540, 1000)
@@ -32,7 +44,7 @@ offset_top = 200.0
 offset_right = 200.0
 offset_bottom = 400.0
 grow_horizontal = 2
-texture = ExtResource("1_8qnic")
+texture = ExtResource("1_h3nej")
 expand_mode = 1
 
 [node name="Label" type="Label" parent="PremiumHeader"]
@@ -55,7 +67,7 @@ text = "PremiumChestTrad"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Label" type="Label" parent="."]
+[node name="Warning" type="Label" parent="."]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -80,3 +92,345 @@ anchor_bottom = 0.0
 offset_top = 470.0
 offset_bottom = 470.0
 grow_vertical = 1
+
+[node name="PremiumHeader2" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(400, 200)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 1100.0
+offset_right = 200.0
+offset_bottom = 1300.0
+grow_horizontal = 2
+texture = ExtResource("5_7jqdp")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="PremiumHeader2"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -156.0
+offset_top = 22.0
+offset_right = 156.0
+offset_bottom = 76.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_dpjcc")
+theme_type_variation = &"HeaderMedium"
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "PremiumShopTrad"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Warning2" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -164.0
+offset_top = 1300.0
+offset_right = 164.0
+offset_bottom = 1376.0
+grow_horizontal = 2
+theme = SubResource("Theme_bkr5n")
+text = "warningChestTrad"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -259.0
+offset_top = 1400.0
+offset_right = 259.0
+offset_bottom = 1620.0
+grow_horizontal = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="Pannel" type="TextureButton" parent="HBoxContainer"]
+custom_minimum_size = Vector2(150, 220)
+layout_mode = 2
+texture_normal = ExtResource("6_qmq61")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="HBoxContainer/Pannel"]
+custom_minimum_size = Vector2(130, 50)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -65.0
+offset_top = 10.0
+offset_right = 65.0
+offset_bottom = 60.0
+grow_horizontal = 2
+theme = SubResource("Theme_85haj")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "FirstGemOffer"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Icon" type="TextureRect" parent="HBoxContainer/Pannel"]
+custom_minimum_size = Vector2(60, 80)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -55.0
+offset_right = 30.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_xn1f1")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="HBoxContainer/Pannel/Icon"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -51.0
+offset_top = -13.0
+offset_right = 51.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_ci1h0")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "350"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Price" type="TextureRect" parent="HBoxContainer/Pannel"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -60.0
+offset_right = 40.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("7_f3h8m")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="HBoxContainer/Pannel/Price"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_ci1h0")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "FirstGemPrice"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Pannel2" type="TextureButton" parent="HBoxContainer"]
+custom_minimum_size = Vector2(150, 220)
+layout_mode = 2
+texture_normal = ExtResource("6_qmq61")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="HBoxContainer/Pannel2"]
+custom_minimum_size = Vector2(130, 50)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -65.0
+offset_top = 10.0
+offset_right = 65.0
+offset_bottom = 60.0
+grow_horizontal = 2
+theme = SubResource("Theme_85haj")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "SecondGemOffer"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Icon" type="TextureRect" parent="HBoxContainer/Pannel2"]
+custom_minimum_size = Vector2(60, 80)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -55.0
+offset_right = 30.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_xn1f1")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="HBoxContainer/Pannel2/Icon"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -51.0
+offset_top = -13.0
+offset_right = 51.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_ci1h0")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "2000"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Price" type="TextureRect" parent="HBoxContainer/Pannel2"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -60.0
+offset_right = 40.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("7_f3h8m")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="HBoxContainer/Pannel2/Price"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_ci1h0")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "SecondGemPrice"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Pannel3" type="TextureButton" parent="HBoxContainer"]
+custom_minimum_size = Vector2(150, 220)
+layout_mode = 2
+texture_normal = ExtResource("6_qmq61")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="HBoxContainer/Pannel3"]
+custom_minimum_size = Vector2(130, 50)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -65.0
+offset_top = 10.0
+offset_right = 65.0
+offset_bottom = 60.0
+grow_horizontal = 2
+theme = SubResource("Theme_85haj")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "ThirdGemOffer"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Icon" type="TextureRect" parent="HBoxContainer/Pannel3"]
+custom_minimum_size = Vector2(60, 80)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -55.0
+offset_right = 30.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_xn1f1")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="HBoxContainer/Pannel3/Icon"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -51.0
+offset_top = -13.0
+offset_right = 51.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_ci1h0")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "5000"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Price" type="TextureRect" parent="HBoxContainer/Pannel3"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -60.0
+offset_right = 40.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("7_f3h8m")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="HBoxContainer/Pannel3/Price"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_ci1h0")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "ThirdGemPrice"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

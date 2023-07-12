@@ -17,3 +17,10 @@ Options,Options,Options
 Language,Language,Langue
 PremiumChestTrad,PREMIUM CHESTS,COFFRES PRIMES
 warningChestTrad,Purchased chests open immediately and duplicated loots give you xp,Les coffres s'ouvrent directement après l'achat et les doublons fournissent de l'xp
+PremiumShopTrad,PREMIUM SHOP,MAGASIN PRIME
+FirstGemOffer,POUCH OF GEMS,POCHE DE GEMMES
+SecondGemOffer,CHEST OF GEMS,COFFRE DE GEMMES
+ThirdGemOffer,CONTAINER OF GEMS,CONTENEUR DE GEMMES
+FirstGemPrice,0.99 $,0.79 €
+SecondGemPrice,2.99 $,1.99 €
+ThirdGemPrice,9.99 $,8.99 €

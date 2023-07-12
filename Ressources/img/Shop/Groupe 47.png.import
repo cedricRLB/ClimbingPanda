@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dr84j8gw1e5hw"
-path="res://.godot/imported/Groupe 45@3x.png-625578de2c66cff76e14dee4b1dc11da.ctex"
+uid="uid://cu6ees4rhhoh7"
+path="res://.godot/imported/Groupe 47.png-6bb4f879c80d96e2139d35511012a6a3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Ressources/img/Shop/Groupe 45@3x.png"
-dest_files=["res://.godot/imported/Groupe 45@3x.png-625578de2c66cff76e14dee4b1dc11da.ctex"]
+source_file="res://Ressources/img/Shop/Groupe 47.png"
+dest_files=["res://.godot/imported/Groupe 47.png-6bb4f879c80d96e2139d35511012a6a3.ctex"]
 
 [params]
 
