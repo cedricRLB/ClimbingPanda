@@ -1,17 +1,19 @@
-[gd_scene load_steps=14 format=3 uid="uid://xva2p6i3s67"]
+[gd_scene load_steps=24 format=3 uid="uid://84eoq6m4o7fa"]
 
+[ext_resource type="Script" path="res://ScenesAndScripts/MainMenu/pop_up_settings.gd" id="1_2gf36"]
 [ext_resource type="Texture2D" uid="uid://2f4bumvnqf6s" path="res://Ressources/settingsPopUp/Composant 23 – 2@3x.png" id="1_fidu3"]
-[ext_resource type="Texture2D" uid="uid://snwaco7s4ede" path="res://Ressources/settingsPopUp/Fichier 1@3x.png" id="2_ba5ek"]
-[ext_resource type="FontFile" uid="uid://cl62h5m1xi3ux" path="res://Ressources/fonts/Outfit-Black.ttf" id="2_p4xx5"]
+[ext_resource type="FontFile" uid="uid://0mkkl66gjf15" path="res://Ressources/fonts/Outfit-Black.ttf" id="2_p4xx5"]
 [ext_resource type="Texture2D" uid="uid://bpof5jd46kvvy" path="res://Ressources/settingsPopUp/Composant 22 – 6.svg" id="3_drv11"]
 [ext_resource type="Texture2D" uid="uid://ohiaiivpwnsu" path="res://Ressources/settingsPopUp/Composant 24 – 1@3x.png" id="4_gp21p"]
 [ext_resource type="Texture2D" uid="uid://ba44hpccjdcl3" path="res://Ressources/settingsPopUp/Composant 18 – 21.svg" id="5_xic2f"]
+[ext_resource type="Texture2D" uid="uid://b04gfln452d0t" path="res://Ressources/settingsPopUp/Composant 25 – 2.png" id="7_c1kjd"]
+[ext_resource type="Texture2D" uid="uid://2k6ucwpgqp74" path="res://Ressources/settingsPopUp/Rectangle 188.png" id="8_tqhm8"]
+[ext_resource type="Texture2D" uid="uid://k8jbr515jtdp" path="res://Ressources/settingsPopUp/Composant 18 – 42.png" id="9_qgswm"]
+[ext_resource type="FontFile" uid="uid://ci2tmubx8av7v" path="res://Ressources/fonts/Outfit-Bold.ttf" id="10_u3fuv"]
 
 [sub_resource type="Theme" id="Theme_2v0ul"]
 default_font = ExtResource("2_p4xx5")
-
-[sub_resource type="LabelSettings" id="LabelSettings_ncjna"]
-font_size = 32
+default_font_size = 30
 
 [sub_resource type="LabelSettings" id="LabelSettings_0h2sg"]
 font = ExtResource("2_p4xx5")
@@ -33,6 +35,31 @@ font_size = 23
 font = ExtResource("2_p4xx5")
 font_size = 19
 
+[sub_resource type="Theme" id="Theme_w88pi"]
+default_font = ExtResource("2_p4xx5")
+default_font_size = 20
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ugbyb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jyuma"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qu1q6"]
+
+[sub_resource type="Theme" id="Theme_vj5ln"]
+default_font = ExtResource("2_p4xx5")
+default_font_size = 30
+TextEdit/styles/focus = SubResource("StyleBoxEmpty_ugbyb")
+TextEdit/styles/normal = SubResource("StyleBoxEmpty_jyuma")
+TextEdit/styles/read_only = SubResource("StyleBoxEmpty_qu1q6")
+
+[sub_resource type="Theme" id="Theme_curee"]
+default_font = ExtResource("2_p4xx5")
+default_font_size = 10
+
+[sub_resource type="Theme" id="Theme_hkgdp"]
+default_font = ExtResource("10_u3fuv")
+default_font_size = 20
+
 [node name="PopUp" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -40,6 +67,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_2gf36")
 
 [node name="ColorRect" type="ColorRect" parent="."]
 layout_mode = 1
@@ -50,9 +78,18 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.588235)
 
+[node name="Exit" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
 [node name="MainRect" type="TextureRect" parent="."]
 layout_mode = 1
-anchors_preset = 8
+anchors_preset = -1
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -66,33 +103,18 @@ grow_vertical = 2
 texture = ExtResource("1_fidu3")
 expand_mode = 1
 
-[node name="Panda" type="TextureRect" parent="MainRect"]
-layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -90.0
-offset_top = -125.0
-offset_right = 90.0
-offset_bottom = 6.0
-grow_horizontal = 2
-texture = ExtResource("2_ba5ek")
-expand_mode = 1
-
 [node name="SettingsLabel" type="Label" parent="MainRect"]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -87.5
-offset_top = 15.0
-offset_right = 87.5
-offset_bottom = 63.5
+offset_left = -179.5
+offset_top = 16.0
+offset_right = 179.5
+offset_bottom = 65.0
 grow_horizontal = 2
 theme = SubResource("Theme_2v0ul")
-text = "Settings
-"
-label_settings = SubResource("LabelSettings_ncjna")
+text = "SettingsTrad"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
@@ -143,6 +165,7 @@ offset_top = 247.0
 offset_right = 122.0
 offset_bottom = 294.0
 texture_normal = ExtResource("5_xic2f")
+ignore_texture_size = true
 stretch_mode = 0
 
 [node name="LabelMusicOn" type="Label" parent="MainRect/MusicOn"]
@@ -164,6 +187,7 @@ offset_top = 247.0
 offset_right = 220.0
 offset_bottom = 294.0
 texture_normal = ExtResource("5_xic2f")
+ignore_texture_size = true
 stretch_mode = 0
 
 [node name="LabelMusicOff" type="Label" parent="MainRect/MusicOff"]
@@ -184,7 +208,7 @@ offset_left = 322.0
 offset_top = 211.0
 offset_right = 379.0
 offset_bottom = 243.0
-text = "SFX
+text = "Sfx
 "
 label_settings = SubResource("LabelSettings_0h2sg")
 horizontal_alignment = 1
@@ -197,6 +221,7 @@ offset_top = 247.0
 offset_right = 349.0
 offset_bottom = 294.0
 texture_normal = ExtResource("5_xic2f")
+ignore_texture_size = true
 stretch_mode = 0
 
 [node name="LabelSFXOn" type="Label" parent="MainRect/SFXOn"]
@@ -218,6 +243,7 @@ offset_top = 247.0
 offset_right = 447.0
 offset_bottom = 294.0
 texture_normal = ExtResource("5_xic2f")
+ignore_texture_size = true
 stretch_mode = 0
 
 [node name="LabelSFXOff" type="Label" parent="MainRect/SFXOff"]
@@ -234,11 +260,11 @@ vertical_alignment = 1
 
 [node name="LabelLanguage" type="Label" parent="MainRect"]
 layout_mode = 0
-offset_left = 77.0
+offset_left = 35.0
 offset_top = 312.0
-offset_right = 186.0
+offset_right = 223.0
 offset_bottom = 344.0
-text = "Language"
+text = "LanguageTrad"
 label_settings = SubResource("LabelSettings_ygn6n")
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -265,17 +291,19 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="LabelName" type="Label" parent="MainRect"]
-offset_left = 300.0
+layout_mode = 0
+offset_left = 261.0
 offset_top = 312.0
-offset_right = 398.0
+offset_right = 450.0
 offset_bottom = 344.0
-text = "Name
+text = "NameTrad
 "
 label_settings = SubResource("LabelSettings_ygn6n")
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="ButtonName" type="TextureButton" parent="MainRect"]
+layout_mode = 0
 offset_left = 266.0
 offset_top = 343.0
 offset_right = 446.0
@@ -284,11 +312,9 @@ offset_bottom = 383.0
 [node name="LabelChangeName" type="Label" parent="MainRect/ButtonName"]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 1.25
-anchor_right = 2.25
+anchor_right = 0.937
 anchor_bottom = 1.0
-offset_left = -225.0
-offset_right = -225.0
+offset_right = 11.34
 grow_horizontal = 2
 grow_vertical = 2
 text = "CHANGE NAME
@@ -299,6 +325,7 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="ButtonLanguage2" type="TextureButton" parent="MainRect"]
+layout_mode = 0
 offset_left = 38.0
 offset_top = 459.0
 offset_right = 218.0
@@ -320,6 +347,7 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="ButtonLanguage3" type="TextureButton" parent="MainRect"]
+layout_mode = 0
 offset_left = 37.0
 offset_top = 516.0
 offset_right = 217.0
@@ -341,6 +369,7 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="ButtonLanguage4" type="TextureButton" parent="MainRect"]
+layout_mode = 0
 offset_left = 245.0
 offset_top = 517.0
 offset_right = 425.0
@@ -363,6 +392,7 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="ButtonLanguage5" type="TextureButton" parent="MainRect"]
+layout_mode = 0
 offset_left = 266.0
 offset_top = 460.0
 offset_right = 446.0
@@ -382,3 +412,165 @@ label_settings = SubResource("LabelSettings_5knh8")
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="NewNamePOPUP" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.588235)
+
+[node name="ExitNamePOPUP" type="Button" parent="NewNamePOPUP"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="Panel" type="TextureRect" parent="NewNamePOPUP"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -190.0
+offset_top = -121.5
+offset_right = 190.0
+offset_bottom = 121.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_c1kjd")
+
+[node name="Label" type="Label" parent="NewNamePOPUP/Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 13.0
+offset_right = 150.0
+offset_bottom = 71.0
+grow_horizontal = 2
+theme = SubResource("Theme_w88pi")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "ChooseNameTrad"
+vertical_alignment = 2
+autowrap_mode = 2
+clip_text = true
+uppercase = true
+
+[node name="ExitNamePOPUPButton" type="TextureButton" parent="NewNamePOPUP/Panel"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -53.0
+offset_top = 23.0
+offset_right = -24.0
+offset_bottom = 52.0
+grow_horizontal = 0
+texture_normal = ExtResource("3_drv11")
+stretch_mode = 0
+flip_h = true
+
+[node name="InputTexture" type="TextureRect" parent="NewNamePOPUP/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -153.0
+offset_top = -41.5
+offset_right = 153.0
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_tqhm8")
+
+[node name="TextEdit" type="TextEdit" parent="NewNamePOPUP/Panel/InputTexture"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 23.0
+offset_top = 5.0
+offset_right = -20.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_vj5ln")
+placeholder_text = "MyName"
+autowrap_mode = 1
+
+[node name="Warning" type="Label" parent="NewNamePOPUP/Panel"]
+modulate = Color(1, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -184.0
+offset_top = -103.0
+offset_right = 184.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_curee")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="Accept" type="TextureButton" parent="NewNamePOPUP/Panel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -67.0
+offset_top = -78.0
+offset_right = 71.0
+offset_bottom = -21.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("9_qgswm")
+
+[node name="Label" type="Label" parent="NewNamePOPUP/Panel/Accept"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = 6.0
+offset_right = -10.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_hkgdp")
+text = "AcceptTrad"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+uppercase = true
+
+[connection signal="pressed" from="Exit" to="." method="hideSelf"]
+[connection signal="pressed" from="MainRect/ExitButton" to="." method="hideSelf"]
+[connection signal="pressed" from="MainRect/MusicOn" to="." method="_on_music_on_pressed"]
+[connection signal="pressed" from="MainRect/MusicOff" to="." method="_on_music_off_pressed"]
+[connection signal="pressed" from="MainRect/SFXOn" to="." method="_on_sfx_on_pressed"]
+[connection signal="pressed" from="MainRect/SFXOff" to="." method="_on_sfx_off_pressed"]
+[connection signal="pressed" from="MainRect/ButtonLanguage" to="." method="_on_button_language_pressed"]
+[connection signal="pressed" from="MainRect/ButtonName" to="." method="_on_button_name_pressed"]
+[connection signal="pressed" from="NewNamePOPUP/ExitNamePOPUP" to="." method="hideNamePOPUP"]
+[connection signal="pressed" from="NewNamePOPUP/Panel/ExitNamePOPUPButton" to="." method="hideNamePOPUP"]
+[connection signal="text_changed" from="NewNamePOPUP/Panel/InputTexture/TextEdit" to="." method="_on_text_edit_text_changed"]
+[connection signal="pressed" from="NewNamePOPUP/Panel/Accept" to="." method="_on_accept_pressed"]

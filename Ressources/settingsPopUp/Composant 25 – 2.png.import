@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drdjrhmc3lu86"
-path="res://.godot/imported/Rectangle 129.svg-47c299eb3fcf4a0f5d38b808533f9d97.ctex"
+uid="uid://b04gfln452d0t"
+path="res://.godot/imported/Composant 25 – 2.png-8500d0ddcb127744d2d25297271c401c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Ressources/settingsPopUp/Rectangle 129.svg"
-dest_files=["res://.godot/imported/Rectangle 129.svg-47c299eb3fcf4a0f5d38b808533f9d97.ctex"]
+source_file="res://Ressources/settingsPopUp/Composant 25 – 2.png"
+dest_files=["res://.godot/imported/Composant 25 – 2.png-8500d0ddcb127744d2d25297271c401c.ctex"]
 
 [params]
 
@@ -32,6 +32,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false

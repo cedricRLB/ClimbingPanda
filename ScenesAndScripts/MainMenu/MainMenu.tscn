@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://cehwg0avpeex2"]
+[gd_scene load_steps=13 format=3 uid="uid://cehwg0avpeex2"]
 
 [ext_resource type="PackedScene" uid="uid://cnv2esj0vb6r5" path="res://ScenesAndScripts/components/TopBar.tscn" id="1_3l5an"]
 [ext_resource type="PackedScene" uid="uid://hi5fkn47rj7v" path="res://ScenesAndScripts/components/Navbar.tscn" id="1_7fi0d"]
@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://bu7fj8jyk61tb" path="res://ScenesAndScripts/Play/play.tscn" id="4_d3h18"]
 [ext_resource type="PackedScene" uid="uid://cjku2g8t17w0k" path="res://ScenesAndScripts/Shop/Shop.tscn" id="5_ylxw7"]
 [ext_resource type="PackedScene" uid="uid://d21qemo2f2xso" path="res://ScenesAndScripts/Inventory/Inventory.tscn" id="8_j0r7w"]
+[ext_resource type="PackedScene" uid="uid://84eoq6m4o7fa" path="res://ScenesAndScripts/MainMenu/pop_up_settings.tscn" id="9_ugqgd"]
 
 [sub_resource type="Animation" id="Animation_64x2j"]
 resource_name = "BGToPlay"
@@ -111,15 +112,16 @@ layout_mode = 1
 [node name="Inventory" parent="Play" instance=ExtResource("8_j0r7w")]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = -1.0
-anchor_right = 0.0
+anchor_left = 1.0
+anchor_right = 2.0
 grow_horizontal = 1
 
 [node name="Shop" parent="Play" instance=ExtResource("5_ylxw7")]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 1.0
-anchor_right = 2.0
+anchor_left = -1.052
+anchor_right = 0.0
+offset_left = 28.08
 grow_horizontal = 0
 
 [node name="TopBar" parent="." instance=ExtResource("1_3l5an")]
@@ -128,3 +130,9 @@ layout_mode = 1
 [node name="Navbar" parent="." instance=ExtResource("1_7fi0d")]
 layout_mode = 1
 offset_top = -121.0
+
+[node name="PopUp" parent="." instance=ExtResource("9_ugqgd")]
+visible = false
+layout_mode = 1
+
+[connection signal="userNameChanged" from="PopUp" to="." method="_on_pop_up_user_name_changed"]

@@ -22,8 +22,14 @@ func ToScene(Scene):
 				x = 0
 			"Inventory":
 				$AnimationPlayer.play_backwards("BGToPlay")
-				x = $Play/Inventory.position.x
+				x = -$Play/Inventory.position.x
 			"Shop":
 				$AnimationPlayer.play_backwards("BGToPlay")
-				x = $Play/Shop.position.x
+				x = -$Play/Shop.position.x
 		tween.tween_property($Play, "position",Vector2( x, $Play.position.y),0.2)
+
+func DisplayPopUp():
+	$PopUp.show()
+
+func _on_pop_up_user_name_changed():
+	$TopBar.refreshUserName()

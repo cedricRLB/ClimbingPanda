@@ -37,6 +37,7 @@ texture = ExtResource("2_xa6k8")
 expand_mode = 1
 
 [node name="ButtonCoffre" type="Button" parent="Navbar"]
+self_modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.008
@@ -46,7 +47,7 @@ offset_top = 0.0239999
 offset_right = -0.660004
 flat = true
 
-[node name="Coffre" type="TextureRect" parent="Navbar/ButtonCoffre"]
+[node name="Icon" type="TextureRect" parent="Navbar/ButtonCoffre"]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -61,22 +62,32 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("3_lhi4i")
 
-[node name="ArrowChest" type="TextureRect" parent="Navbar/ButtonCoffre"]
+[node name="Arrows" type="Control" parent="Navbar/ButtonCoffre"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Arrow" type="TextureRect" parent="Navbar/ButtonCoffre/Arrows"]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_left = -37.0
+offset_left = -32.0
 offset_top = -12.5
-offset_right = -12.0
+offset_right = -7.0
 offset_bottom = 12.5
 grow_horizontal = 0
 grow_vertical = 2
 texture = ExtResource("4_c85vv")
 
 [node name="ButtonPlay" type="Button" parent="Navbar"]
+self_modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.332
@@ -88,7 +99,7 @@ offset_top = 0.0239999
 offset_right = -0.579987
 flat = true
 
-[node name="Play" type="TextureRect" parent="Navbar/ButtonPlay"]
+[node name="Icon" type="TextureRect" parent="Navbar/ButtonPlay"]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -101,34 +112,44 @@ offset_right = 19.5
 offset_bottom = -21.0
 texture = ExtResource("5_rmeac")
 
-[node name="ArrowPlay1" type="TextureRect" parent="Navbar/ButtonPlay"]
+[node name="Arrows" type="Control" parent="Navbar/ButtonPlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ArrowPlay1" type="TextureRect" parent="Navbar/ButtonPlay/Arrows"]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_left = -36.0
+offset_left = -31.0
 offset_top = -12.5
-offset_right = -11.0
+offset_right = -6.0
 offset_bottom = 12.5
 grow_horizontal = 0
 grow_vertical = 2
 texture = ExtResource("4_c85vv")
 
-[node name="ArrowPlay2" type="TextureRect" parent="Navbar/ButtonPlay"]
+[node name="ArrowPlay2" type="TextureRect" parent="Navbar/ButtonPlay/Arrows"]
 layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
-offset_left = 10.0
+offset_left = 5.0
 offset_top = -12.5
-offset_right = 35.0
+offset_right = 30.0
 offset_bottom = 12.5
 grow_vertical = 2
 texture = ExtResource("6_a40ba")
 
 [node name="ButtonLivre" type="Button" parent="Navbar"]
+self_modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.678
@@ -142,7 +163,7 @@ grow_vertical = 2
 theme = SubResource("Theme_xt0ll")
 flat = true
 
-[node name="Livre" type="TextureRect" parent="Navbar/ButtonLivre"]
+[node name="Icon" type="TextureRect" parent="Navbar/ButtonLivre"]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -157,14 +178,23 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("7_tv16s")
 
-[node name="ArrowInventory" type="TextureRect" parent="Navbar/ButtonLivre"]
+[node name="Arrows" type="Control" parent="Navbar/ButtonLivre"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ArrowInventory" type="TextureRect" parent="Navbar/ButtonLivre/Arrows"]
 layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
-offset_left = 10.0
+offset_left = 5.0
 offset_top = -12.5
-offset_right = 35.0
+offset_right = 30.0
 offset_bottom = 12.5
 grow_vertical = 2
 texture = ExtResource("6_a40ba")

@@ -3,7 +3,7 @@ extends  Node
 var filePath = "user://profile.data"
 
 var ProfileDictionary = {
-	'username':'',
+	'username':'PandaPlayer',
 	'xp':0,
 	'bestScore':0,
 }
@@ -15,10 +15,10 @@ func _ready():
 		getFromFile()
 
 func getUsername():
-	return ProfileDictionary['username']
+	return str(ProfileDictionary['username'])
 
 func setUsername(value):
-	ProfileDictionary['username'] = int(value)
+	ProfileDictionary['username'] = str(value)
 	writeFile()
 
 func getXp():
