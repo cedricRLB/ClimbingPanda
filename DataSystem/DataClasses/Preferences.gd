@@ -19,6 +19,7 @@ func _ready():
 		writeFile()
 	else :
 		getFromFile()
+	TranslationServer.set_locale(PreferencesDictionary["language"])
 
 func getMusic():
 	return PreferencesDictionary['music']
