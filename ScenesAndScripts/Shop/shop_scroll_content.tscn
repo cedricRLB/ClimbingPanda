@@ -1,12 +1,15 @@
-[gd_scene load_steps=14 format=3 uid="uid://05i7dpip520x"]
+[gd_scene load_steps=19 format=3 uid="uid://05i7dpip520x"]
 
+[ext_resource type="Script" path="res://ScenesAndScripts/Shop/shop_scroll_content.gd" id="1_5u4b7"]
 [ext_resource type="Texture2D" uid="uid://bafj5wgoj62hh" path="res://Ressources/img/Shop/Groupe 45.png" id="1_h3nej"]
 [ext_resource type="FontFile" uid="uid://ci2tmubx8av7v" path="res://Ressources/fonts/Outfit-Bold.ttf" id="2_87ywm"]
-[ext_resource type="PackedScene" uid="uid://cqp5amvym5cae" path="res://ScenesAndScripts/Shop/components/item_list.tscn" id="3_cql20"]
 [ext_resource type="FontFile" uid="uid://570r6tavonmq" path="res://Ressources/fonts/Outfit-Light.ttf" id="3_mhet7"]
+[ext_resource type="Texture2D" uid="uid://dy68ovrcymm2q" path="res://Ressources/img/Shop/Composant 14 – 1@3x.png" id="4_ibc1w"]
 [ext_resource type="Texture2D" uid="uid://5fdx5fqdf6i3" path="res://Ressources/img/Shop/Groupe 46.png" id="5_7jqdp"]
 [ext_resource type="Texture2D" uid="uid://cu6ees4rhhoh7" path="res://Ressources/img/Shop/Groupe 47.png" id="6_qmq61"]
+[ext_resource type="Texture2D" uid="uid://cg4ny3r85uoqk" path="res://icon.svg" id="6_ws66f"]
 [ext_resource type="FontFile" uid="uid://0mkkl66gjf15" path="res://Ressources/fonts/Outfit-Black.ttf" id="7_5elb0"]
+[ext_resource type="Texture2D" uid="uid://4afvvh7yqfms" path="res://Ressources/img/icons/Gems@3x.png" id="7_5wqsg"]
 [ext_resource type="Texture2D" uid="uid://dx6t8nsb2t46o" path="res://Ressources/img/Shop/Composant 29 – 1.png" id="7_f3h8m"]
 [ext_resource type="Texture2D" uid="uid://b31fh2t84qswp" path="res://Ressources/img/Shop/Composant 30 – 1.png" id="8_xn1f1"]
 
@@ -19,19 +22,28 @@ default_font = ExtResource("3_mhet7")
 [sub_resource type="Theme" id="Theme_85haj"]
 default_font = ExtResource("7_5elb0")
 
+[sub_resource type="Theme" id="Theme_7dqpe"]
+default_font = ExtResource("7_5elb0")
+default_font_size = 20
+
+[sub_resource type="Theme" id="Theme_dqsrv"]
+default_font = ExtResource("7_5elb0")
+default_font_size = 30
+
 [sub_resource type="Theme" id="Theme_ci1h0"]
 default_font = ExtResource("7_5elb0")
 default_font_size = 22
 
 [node name="ShopScrollContent" type="Control"]
-custom_minimum_size = Vector2(540, 1900)
+custom_minimum_size = Vector2(540, 1500)
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_bottom = 940.0
+offset_bottom = 440.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_5u4b7")
 
 [node name="PremiumHeader" type="TextureRect" parent="."]
 custom_minimum_size = Vector2(400, 200)
@@ -83,16 +95,282 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="ItemList" parent="." instance=ExtResource("3_cql20")]
+[node name="ChestContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -280.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = -15
+alignment = 1
+
+[node name="Chest1" type="TextureButton" parent="ChestContainer"]
+custom_minimum_size = Vector2(190, 300)
+layout_mode = 2
+mouse_filter = 1
+texture_normal = ExtResource("4_ibc1w")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="RarityLabel" type="Label" parent="ChestContainer/Chest1"]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-anchor_bottom = 0.0
-offset_top = 470.0
-offset_bottom = 470.0
-grow_vertical = 1
+offset_left = -65.0
+offset_top = 20.0
+offset_right = 65.0
+offset_bottom = 44.0
+grow_horizontal = 2
+theme = SubResource("Theme_85haj")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "CommonTrad"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+uppercase = true
+
+[node name="ChestLabel" type="Label" parent="ChestContainer/Chest1/RarityLabel"]
+layout_mode = 0
+offset_top = 20.0
+offset_right = 130.0
+offset_bottom = 60.0
+theme = SubResource("Theme_7dqpe")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "ChestTrad"
+horizontal_alignment = 1
+clip_text = true
+uppercase = true
+
+[node name="Icon" type="TextureRect" parent="ChestContainer/Chest1"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -50.0
+offset_right = 40.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_ws66f")
+expand_mode = 1
+
+[node name="Price" type="Label" parent="ChestContainer/Chest1"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -15.0
+offset_top = -90.0
+offset_right = -4.0
+offset_bottom = -49.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_dqsrv")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+horizontal_alignment = 2
+
+[node name="Currency" type="TextureRect" parent="ChestContainer/Chest1/Price"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -14.0
+offset_right = 21.0
+offset_bottom = 14.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("7_5wqsg")
+expand_mode = 1
+
+[node name="Chest2" type="TextureButton" parent="ChestContainer"]
+custom_minimum_size = Vector2(190, 300)
+layout_mode = 2
 mouse_filter = 1
+texture_normal = ExtResource("4_ibc1w")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="RarityLabel" type="Label" parent="ChestContainer/Chest2"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -65.0
+offset_top = 20.0
+offset_right = 65.0
+offset_bottom = 44.0
+grow_horizontal = 2
+theme = SubResource("Theme_85haj")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "RareTrad"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+uppercase = true
+
+[node name="ChestLabel" type="Label" parent="ChestContainer/Chest2/RarityLabel"]
+layout_mode = 0
+offset_top = 20.0
+offset_right = 130.0
+offset_bottom = 60.0
+theme = SubResource("Theme_7dqpe")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "ChestTrad"
+horizontal_alignment = 1
+clip_text = true
+uppercase = true
+
+[node name="Icon" type="TextureRect" parent="ChestContainer/Chest2"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -50.0
+offset_right = 40.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_ws66f")
+expand_mode = 1
+
+[node name="Price" type="Label" parent="ChestContainer/Chest2"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -15.0
+offset_top = -90.0
+offset_right = -4.0
+offset_bottom = -49.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_dqsrv")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+horizontal_alignment = 2
+
+[node name="Currency" type="TextureRect" parent="ChestContainer/Chest2/Price"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -14.0
+offset_right = 21.0
+offset_bottom = 14.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("7_5wqsg")
+expand_mode = 1
+
+[node name="Chest3" type="TextureButton" parent="ChestContainer"]
+custom_minimum_size = Vector2(190, 300)
+layout_mode = 2
+mouse_filter = 1
+texture_normal = ExtResource("4_ibc1w")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="RarityLabel" type="Label" parent="ChestContainer/Chest3"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -65.0
+offset_top = 20.0
+offset_right = 65.0
+offset_bottom = 44.0
+grow_horizontal = 2
+theme = SubResource("Theme_85haj")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "LegendaryTrad"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+uppercase = true
+
+[node name="ChestLabel" type="Label" parent="ChestContainer/Chest3/RarityLabel"]
+layout_mode = 0
+offset_top = 20.0
+offset_right = 130.0
+offset_bottom = 60.0
+theme = SubResource("Theme_7dqpe")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "ChestTrad"
+horizontal_alignment = 1
+clip_text = true
+uppercase = true
+
+[node name="Icon" type="TextureRect" parent="ChestContainer/Chest3"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -50.0
+offset_right = 40.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_ws66f")
+expand_mode = 1
+
+[node name="Price" type="Label" parent="ChestContainer/Chest3"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -15.0
+offset_top = -90.0
+offset_right = -4.0
+offset_bottom = -49.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_dqsrv")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+horizontal_alignment = 2
+
+[node name="Currency" type="TextureRect" parent="ChestContainer/Chest3/Price"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -14.0
+offset_right = 21.0
+offset_bottom = 14.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("7_5wqsg")
+expand_mode = 1
 
 [node name="PremiumHeader2" type="TextureRect" parent="."]
 custom_minimum_size = Vector2(400, 200)
@@ -101,9 +379,9 @@ anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -200.0
-offset_top = 1100.0
+offset_top = 800.0
 offset_right = 200.0
-offset_bottom = 1300.0
+offset_bottom = 1000.0
 grow_horizontal = 2
 texture = ExtResource("5_7jqdp")
 expand_mode = 1
@@ -134,9 +412,9 @@ anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -164.0
-offset_top = 1300.0
+offset_top = 1000.0
 offset_right = 164.0
-offset_bottom = 1376.0
+offset_bottom = 1076.0
 grow_horizontal = 2
 theme = SubResource("Theme_bkr5n")
 text = "warningChestTrad"
@@ -144,20 +422,20 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="OffersContainer" type="HBoxContainer" parent="."]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -259.0
-offset_top = 1400.0
+offset_top = 1100.0
 offset_right = 259.0
-offset_bottom = 1620.0
+offset_bottom = 1320.0
 grow_horizontal = 2
 theme_override_constants/separation = 15
 alignment = 1
 
-[node name="Pannel" type="TextureButton" parent="HBoxContainer"]
+[node name="Pannel1" type="TextureButton" parent="OffersContainer"]
 custom_minimum_size = Vector2(150, 220)
 layout_mode = 2
 mouse_filter = 1
@@ -165,8 +443,8 @@ texture_normal = ExtResource("6_qmq61")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Label" type="Label" parent="HBoxContainer/Pannel"]
-custom_minimum_size = Vector2(130, 50)
+[node name="Label" type="Label" parent="OffersContainer/Pannel1"]
+custom_minimum_size = Vector2(130, 30)
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -174,7 +452,7 @@ anchor_right = 0.5
 offset_left = -65.0
 offset_top = 10.0
 offset_right = 65.0
-offset_bottom = 60.0
+offset_bottom = 40.0
 grow_horizontal = 2
 theme = SubResource("Theme_85haj")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
@@ -183,7 +461,18 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Icon" type="TextureRect" parent="HBoxContainer/Pannel"]
+[node name="GemsLabel" type="Label" parent="OffersContainer/Pannel1/Label"]
+offset_top = 20.0
+offset_right = 130.0
+offset_bottom = 60.0
+theme = SubResource("Theme_7dqpe")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "GemsTrad"
+horizontal_alignment = 1
+clip_text = true
+uppercase = true
+
+[node name="Icon" type="TextureRect" parent="OffersContainer/Pannel1"]
 custom_minimum_size = Vector2(60, 80)
 layout_mode = 1
 anchors_preset = 8
@@ -200,7 +489,7 @@ grow_vertical = 2
 texture = ExtResource("8_xn1f1")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="HBoxContainer/Pannel/Icon"]
+[node name="Ammount" type="Label" parent="OffersContainer/Pannel1/Icon"]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -215,12 +504,12 @@ grow_horizontal = 2
 grow_vertical = 0
 theme = SubResource("Theme_ci1h0")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-text = "350"
+text = "500"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Price" type="TextureRect" parent="HBoxContainer/Pannel"]
+[node name="Price" type="TextureRect" parent="OffersContainer/Pannel1"]
 custom_minimum_size = Vector2(100, 50)
 layout_mode = 1
 anchors_preset = 7
@@ -237,7 +526,7 @@ grow_vertical = 0
 texture = ExtResource("7_f3h8m")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="HBoxContainer/Pannel/Price"]
+[node name="Label" type="Label" parent="OffersContainer/Pannel1/Price"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -246,12 +535,12 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_ci1h0")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-text = "FirstGemPrice"
+text = "0.99 $"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Pannel2" type="TextureButton" parent="HBoxContainer"]
+[node name="Pannel2" type="TextureButton" parent="OffersContainer"]
 custom_minimum_size = Vector2(150, 220)
 layout_mode = 2
 mouse_filter = 1
@@ -259,8 +548,8 @@ texture_normal = ExtResource("6_qmq61")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Label" type="Label" parent="HBoxContainer/Pannel2"]
-custom_minimum_size = Vector2(130, 50)
+[node name="Label" type="Label" parent="OffersContainer/Pannel2"]
+custom_minimum_size = Vector2(130, 30)
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -268,7 +557,7 @@ anchor_right = 0.5
 offset_left = -65.0
 offset_top = 10.0
 offset_right = 65.0
-offset_bottom = 60.0
+offset_bottom = 40.0
 grow_horizontal = 2
 theme = SubResource("Theme_85haj")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
@@ -277,7 +566,18 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Icon" type="TextureRect" parent="HBoxContainer/Pannel2"]
+[node name="GemsLabel" type="Label" parent="OffersContainer/Pannel2/Label"]
+offset_top = 20.0
+offset_right = 130.0
+offset_bottom = 60.0
+theme = SubResource("Theme_7dqpe")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "GemsTrad"
+horizontal_alignment = 1
+clip_text = true
+uppercase = true
+
+[node name="Icon" type="TextureRect" parent="OffersContainer/Pannel2"]
 custom_minimum_size = Vector2(60, 80)
 layout_mode = 1
 anchors_preset = 8
@@ -294,7 +594,7 @@ grow_vertical = 2
 texture = ExtResource("8_xn1f1")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="HBoxContainer/Pannel2/Icon"]
+[node name="Ammount" type="Label" parent="OffersContainer/Pannel2/Icon"]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -309,12 +609,12 @@ grow_horizontal = 2
 grow_vertical = 0
 theme = SubResource("Theme_ci1h0")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-text = "2000"
+text = "2K"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Price" type="TextureRect" parent="HBoxContainer/Pannel2"]
+[node name="Price" type="TextureRect" parent="OffersContainer/Pannel2"]
 custom_minimum_size = Vector2(100, 50)
 layout_mode = 1
 anchors_preset = 7
@@ -331,7 +631,7 @@ grow_vertical = 0
 texture = ExtResource("7_f3h8m")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="HBoxContainer/Pannel2/Price"]
+[node name="Label" type="Label" parent="OffersContainer/Pannel2/Price"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -340,12 +640,12 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_ci1h0")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-text = "SecondGemPrice"
+text = "2.99 $"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Pannel3" type="TextureButton" parent="HBoxContainer"]
+[node name="Pannel3" type="TextureButton" parent="OffersContainer"]
 custom_minimum_size = Vector2(150, 220)
 layout_mode = 2
 mouse_filter = 1
@@ -353,8 +653,8 @@ texture_normal = ExtResource("6_qmq61")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Label" type="Label" parent="HBoxContainer/Pannel3"]
-custom_minimum_size = Vector2(130, 50)
+[node name="Label" type="Label" parent="OffersContainer/Pannel3"]
+custom_minimum_size = Vector2(130, 30)
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -362,7 +662,7 @@ anchor_right = 0.5
 offset_left = -65.0
 offset_top = 10.0
 offset_right = 65.0
-offset_bottom = 60.0
+offset_bottom = 40.0
 grow_horizontal = 2
 theme = SubResource("Theme_85haj")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
@@ -371,7 +671,18 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Icon" type="TextureRect" parent="HBoxContainer/Pannel3"]
+[node name="GemsLabel" type="Label" parent="OffersContainer/Pannel3/Label"]
+offset_top = 20.0
+offset_right = 130.0
+offset_bottom = 60.0
+theme = SubResource("Theme_7dqpe")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "GemsTrad"
+horizontal_alignment = 1
+clip_text = true
+uppercase = true
+
+[node name="Icon" type="TextureRect" parent="OffersContainer/Pannel3"]
 custom_minimum_size = Vector2(60, 80)
 layout_mode = 1
 anchors_preset = 8
@@ -388,7 +699,7 @@ grow_vertical = 2
 texture = ExtResource("8_xn1f1")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="HBoxContainer/Pannel3/Icon"]
+[node name="Ammount" type="Label" parent="OffersContainer/Pannel3/Icon"]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -403,12 +714,12 @@ grow_horizontal = 2
 grow_vertical = 0
 theme = SubResource("Theme_ci1h0")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-text = "5000"
+text = "10K"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Price" type="TextureRect" parent="HBoxContainer/Pannel3"]
+[node name="Price" type="TextureRect" parent="OffersContainer/Pannel3"]
 custom_minimum_size = Vector2(100, 50)
 layout_mode = 1
 anchors_preset = 7
@@ -425,7 +736,7 @@ grow_vertical = 0
 texture = ExtResource("7_f3h8m")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="HBoxContainer/Pannel3/Price"]
+[node name="Label" type="Label" parent="OffersContainer/Pannel3/Price"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -434,7 +745,14 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_ci1h0")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-text = "ThirdGemPrice"
+text = "9.99 $"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
+
+[connection signal="pressed" from="ChestContainer/Chest1" to="." method="_on_chest_pressed" binds= [1]]
+[connection signal="pressed" from="ChestContainer/Chest2" to="." method="_on_chest_pressed" binds= [2]]
+[connection signal="pressed" from="ChestContainer/Chest3" to="." method="_on_chest_pressed" binds= [3]]
+[connection signal="pressed" from="OffersContainer/Pannel1" to="." method="_on_gem_pressed" binds= [1]]
+[connection signal="pressed" from="OffersContainer/Pannel2" to="." method="_on_gem_pressed" binds= [2]]
+[connection signal="pressed" from="OffersContainer/Pannel3" to="." method="_on_gem_pressed" binds= [3]]

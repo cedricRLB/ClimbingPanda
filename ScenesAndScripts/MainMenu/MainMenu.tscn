@@ -126,6 +126,8 @@ grow_horizontal = 0
 
 [node name="TopBar" parent="." instance=ExtResource("1_3l5an")]
 layout_mode = 1
+offset_bottom = -827.0
+grow_vertical = 1
 
 [node name="Navbar" parent="." instance=ExtResource("1_7fi0d")]
 layout_mode = 1
@@ -135,4 +137,5 @@ offset_top = -121.0
 visible = false
 layout_mode = 1
 
+[connection signal="mouse_entered" from="TopBar" to="." method="_on_top_bar_mouse_entered"]
 [connection signal="userNameChanged" from="PopUp" to="." method="_on_pop_up_user_name_changed"]

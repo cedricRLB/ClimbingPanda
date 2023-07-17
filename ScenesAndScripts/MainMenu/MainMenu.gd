@@ -33,3 +33,8 @@ func DisplayPopUp():
 
 func _on_pop_up_user_name_changed():
 	$TopBar.refreshUserName()
+
+
+
+func _on_top_bar_mouse_entered():
+	print("inside")

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2hnclxomgnyb"
-path="res://.godot/imported/Composant 28 – 1.svg-8c3504e5e23db6d544c49bb8c98c8286.ctex"
+uid="uid://b03lik06eg7d6"
+path="res://.godot/imported/Composant 28 – 1.png-acdc42492701a0108bad6ba05d6c9d57.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Ressources/UI Crates/Composant 28 – 1.svg"
-dest_files=["res://.godot/imported/Composant 28 – 1.svg-8c3504e5e23db6d544c49bb8c98c8286.ctex"]
+source_file="res://Ressources/UI Crates/Composant 28 – 1.png"
+dest_files=["res://.godot/imported/Composant 28 – 1.png-acdc42492701a0108bad6ba05d6c9d57.ctex"]
 
 [params]
 
@@ -32,6 +32,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false

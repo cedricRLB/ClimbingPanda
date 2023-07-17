@@ -1,6 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://cjku2g8t17w0k"]
+[gd_scene load_steps=7 format=3 uid="uid://cjku2g8t17w0k"]
 
+[ext_resource type="Script" path="res://ScenesAndScripts/Shop/Shop.gd" id="1_2nb1b"]
 [ext_resource type="PackedScene" uid="uid://05i7dpip520x" path="res://ScenesAndScripts/Shop/shop_scroll_content.tscn" id="2_8m0u0"]
+[ext_resource type="PackedScene" uid="uid://2sgel82fuoen" path="res://ScenesAndScripts/Shop/PopUpShop.tscn" id="2_c0rr0"]
+[ext_resource type="PackedScene" uid="uid://bqm1q07s1piru" path="res://ScenesAndScripts/Shop/PopUpGems.tscn" id="4_coelv"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_juyn8"]
 
@@ -14,6 +17,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_2nb1b")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="."]
 custom_minimum_size = Vector2(540, 960)
@@ -33,3 +37,11 @@ vertical_scroll_mode = 2
 [node name="ShopScrollContent" parent="ScrollContainer" instance=ExtResource("2_8m0u0")]
 layout_mode = 2
 mouse_filter = 1
+
+[node name="PopUpShop" parent="." instance=ExtResource("2_c0rr0")]
+visible = false
+layout_mode = 1
+
+[node name="PopUpGems" parent="." instance=ExtResource("4_coelv")]
+visible = false
+layout_mode = 1

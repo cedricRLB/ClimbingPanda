@@ -21,12 +21,10 @@ commonchesttrad,COMMON CHEST,COFFRE COMMUN
 PremiumChestTrad,PREMIUM CHESTS,COFFRES PRIMES
 warningChestTrad,Purchased chests open immediately and duplicated loots give you xp,Les coffres s'ouvrent directement après l'achat et les doublons fournissent de l'xp
 PremiumShopTrad,PREMIUM SHOP,MAGASIN PRIME
-FirstGemOffer,POUCH OF GEMS,POCHE DE GEMMES
-SecondGemOffer,CHEST OF GEMS,COFFRE DE GEMMES
-ThirdGemOffer,CONTAINER OF GEMS,CONTENEUR DE GEMMES
-FirstGemPrice,0.99 $,0.79 €
-SecondGemPrice,2.99 $,1.99 €
-ThirdGemPrice,9.99 $,8.99 €
+FirstGemOffer,POUCH OF,POCHE DE
+SecondGemOffer,CHEST OF,COFFRE DE
+ThirdGemOffer,CONTAINER OF,CONTENEUR DE
+GemsTrad,GEMS,GEMMES
 skincollectiontrad,SKIN COLLECTION,COLLECTION DE SKIN
 summarytrad,a summary of all the skins you have collected so far,un récapitulatif de tous vos skins
 ChooseNameTrad,WRITE YOUR NEW NAME :,ECRIVEZ VOTRE NOUVEAU NOM :
@@ -35,3 +33,9 @@ WarnNameSup15Trad,USERNAME CAN'T BE MORE THAN 15 LETTERS LONG,LE NOM NE PEUX PAS
 SettingsTrad,SETTINGS,PARAMETRES
 LanguageTrad,Language,Langue
 NameTrad,Name,Nom
+CommonTrad,COMMON,COMMUN
+RareTrad,RARE,RARE
+LegendaryTrad,LEGENDARY,LEGENDAIRE
+ChestTrad,CHEST,COFFRE
+OpenTrad,OPEN,OUVRIR
+ForTrad,FOR,POUR

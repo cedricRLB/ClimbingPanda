@@ -1,11 +1,29 @@
-[gd_scene load_steps=4 format=3 uid="uid://2sgel82fuoen"]
+[gd_scene load_steps=13 format=3 uid="uid://2sgel82fuoen"]
 
-[ext_resource type="FontFile" uid="uid://ci2tmubx8av7v" path="res://Ressources/fonts/Outfit-Bold.ttf" id="4_w84c1"]
-[ext_resource type="PackedScene" uid="uid://cnv2esj0vb6r5" path="res://ScenesAndScripts/components/TopBar.tscn" id="5_j8sxj"]
+[ext_resource type="Script" path="res://ScenesAndScripts/Shop/PopUpShop.gd" id="1_6e4hk"]
+[ext_resource type="Texture2D" uid="uid://c0pue41kdugpt" path="res://Ressources/UI Crates/Composant 14 – 7@3x.png" id="2_vtiv6"]
+[ext_resource type="Texture2D" uid="uid://crw2gxmr3h837" path="res://Ressources/UI Crates/Composant 26 – 1@3x.png" id="3_dhwaq"]
+[ext_resource type="Texture2D" uid="uid://du638fc64g3fj" path="res://Ressources/UI Crates/Composant 22 – 9.svg" id="4_dsuhl"]
+[ext_resource type="FontFile" uid="uid://0mkkl66gjf15" path="res://Ressources/fonts/Outfit-Black.ttf" id="4_kv20v"]
+[ext_resource type="Texture2D" uid="uid://b03lik06eg7d6" path="res://Ressources/UI Crates/Composant 28 – 1.png" id="6_ptufv"]
+[ext_resource type="Texture2D" uid="uid://4afvvh7yqfms" path="res://Ressources/img/icons/Gems@3x.png" id="7_6dfi7"]
+[ext_resource type="Texture2D" uid="uid://cg4ny3r85uoqk" path="res://icon.svg" id="8_4oxgb"]
 
-[sub_resource type="Theme" id="Theme_2g3d3"]
-default_font = ExtResource("4_w84c1")
-default_font_size = 42
+[sub_resource type="Theme" id="Theme_yo70a"]
+default_font = ExtResource("4_kv20v")
+default_font_size = 30
+
+[sub_resource type="Theme" id="Theme_gtc1h"]
+default_font = ExtResource("4_kv20v")
+default_font_size = 50
+
+[sub_resource type="Theme" id="Theme_wfn31"]
+default_font = ExtResource("4_kv20v")
+default_font_size = 30
+
+[sub_resource type="Theme" id="Theme_nyg45"]
+default_font = ExtResource("4_kv20v")
+default_font_size = 30
 
 [node name="PopUpShop" type="Control"]
 layout_mode = 3
@@ -14,9 +32,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-
-[node name="TopBar" parent="." instance=ExtResource("5_j8sxj")]
-layout_mode = 1
+script = ExtResource("1_6e4hk")
 
 [node name="ColorRect" type="ColorRect" parent="."]
 layout_mode = 1
@@ -49,6 +65,7 @@ offset_right = 199.5
 offset_bottom = 282.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_vtiv6")
 expand_mode = 1
 
 [node name="InfoButton" type="TextureButton" parent="FondPopUp"]
@@ -62,6 +79,7 @@ offset_left = -13.981
 offset_top = -13.736
 offset_right = 14.019
 offset_bottom = 14.264
+texture_normal = ExtResource("3_dhwaq")
 ignore_texture_size = true
 stretch_mode = 0
 
@@ -71,24 +89,119 @@ offset_left = 338.5
 offset_top = 28.0
 offset_right = 366.5
 offset_bottom = 56.0
+texture_normal = ExtResource("4_dsuhl")
 stretch_mode = 0
 
-[node name="TextEdit" type="Label" parent="FondPopUp"]
+[node name="RarityLabel" type="Label" parent="FondPopUp"]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.501
-anchor_top = 0.007
-anchor_right = 0.501
-anchor_bottom = 0.007
-offset_left = -99.399
-offset_top = 0.0519998
-offset_right = 99.601
-offset_bottom = 112.052
-theme = SubResource("Theme_2g3d3")
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -124.5
+offset_top = 37.0
+offset_right = 125.5
+offset_bottom = 78.0
+grow_horizontal = 2
+theme = SubResource("Theme_yo70a")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_constants/shadow_offset_y = 3
-theme_override_constants/line_spacing = -18
-text = "COMMON CHEST"
+text = "CommonTrad"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
+uppercase = true
+
+[node name="ChestLabel" type="Label" parent="FondPopUp/RarityLabel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 31.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_gtc1h")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "ChestTrad"
+horizontal_alignment = 1
+clip_text = true
+uppercase = true
+
+[node name="Open" type="TextureButton" parent="FondPopUp"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -116.0
+offset_top = -195.0
+offset_right = 116.0
+offset_bottom = -92.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("6_ptufv")
+ignore_texture_size = true
+
+[node name="OpenLabel" type="Label" parent="FondPopUp/Open"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 44.0
+grow_horizontal = 2
+theme = SubResource("Theme_wfn31")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "OpenTrad"
+horizontal_alignment = 1
+vertical_alignment = 2
+uppercase = true
+
+[node name="Price" type="Label" parent="FondPopUp/Open"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_top = -55.0
+offset_right = -7.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_nyg45")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+horizontal_alignment = 2
+
+[node name="Currency" type="TextureRect" parent="FondPopUp/Open/Price"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -14.0
+offset_right = 21.0
+offset_bottom = 14.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("7_6dfi7")
+expand_mode = 1
+
+[node name="TextureItem" type="TextureRect" parent="FondPopUp"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -64.0
+offset_top = -112.0
+offset_right = 64.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_4oxgb")
+
+[connection signal="pressed" from="ColorRect/Button" to="." method="exit"]
+[connection signal="pressed" from="FondPopUp/QuitButton" to="." method="exit"]
