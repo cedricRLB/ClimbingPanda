@@ -5,8 +5,10 @@ signal userNameChanged
 var activeSetting = preload("res://Ressources/settingsPopUp/Bouton PLAY.svg")
 var inactiveSetting = preload("res://Ressources/settingsPopUp/Composant 18 – 21.svg")
 
+
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	actualiseConnectionButton()
 	displaySettingsButtons()
 	$NewNamePOPUP/Panel/InputTexture/TextEdit.text = Profile.getUsername()
 	$MainRect/ButtonLanguage/LabelCurrentLanguage.text = Preferences.getLanguage()
@@ -77,3 +79,23 @@ func _on_accept_pressed():
 func _on_button_language_pressed():
 	var strName = Preferences.setNextLanguage()
 	$MainRect/ButtonLanguage/LabelCurrentLanguage.text = strName
+
+
+func _on_play_store_button_pressed():
+	if ServiceManager.play_service != null :
+		if ServiceManager.play_service.isSignedIn():
+			print("Already signed in")
+			ServiceManager.play_service.signOut()
+		else:
+			ServiceManager.play_service.signIn()
+		
+
+func actualiseConnectionButton():
+	if ServiceManager.play_service != null:
+		if ServiceManager.play_service.isSignedIn():
+			$MainRect/PlayStoreButton/ConnectStatus.text = "disconnect"
+		else:
+			$MainRect/PlayStoreButton/ConnectStatus.text = "connect"
+	else:
+		$MainRect/PlayStoreButton.modulate = "666666"
+		$MainRect/PlayStoreButton.disabled = true

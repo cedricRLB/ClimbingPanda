@@ -13,7 +13,8 @@ config_version=5
 config/name="ClimbingPanda"
 run/main_scene="res://ScenesAndScripts/main.tscn"
 config/features=PackedStringArray("4.1", "Mobile")
-config/icon="res://icon.svg"
+config/icon="res://Climb2.png"
+boot_splash/minimum_display_time=1000
 
 [autoload]
 
@@ -22,6 +23,7 @@ Profile="*res://DataSystem/DataClasses/Profile.gd"
 Skins="*res://DataSystem/DataClasses/Skins.gd"
 Misc="*res://DataSystem/misc/misc.gd"
 Preferences="*res://DataSystem/DataClasses/Preferences.gd"
+ServiceManager="*res://ServiceManager.gd"
 
 [display]
 

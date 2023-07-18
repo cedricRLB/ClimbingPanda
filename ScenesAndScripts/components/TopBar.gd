@@ -15,3 +15,8 @@ func _on_options_button_pressed():
 
 func refreshUserName():
 	$ScoreBoard/Username.text = Profile.getUsername()
+
+
+func _on_score_board_pressed():
+	if ServiceManager.play_service != null :
+		ServiceManager.play_service.showLeaderBoard("CgkIxor6qvEPEAIQBA")

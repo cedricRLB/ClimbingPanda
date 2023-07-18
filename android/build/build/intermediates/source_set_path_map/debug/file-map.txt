@@ -1,0 +1,17 @@
+com.godot.game-jetified-play-services-base-17.4.0-0 C:\Users\cedet\.gradle\caches\transforms-3\0026f637c57eb980da8a07576487fe80\transformed\jetified-play-services-base-17.4.0\res
+com.godot.game-lifecycle-runtime-2.3.1-1 C:\Users\cedet\.gradle\caches\transforms-3\0ce7ec994a520619fa7bc00a51a36777\transformed\lifecycle-runtime-2.3.1\res
+com.godot.game-fragment-1.3.6-2 C:\Users\cedet\.gradle\caches\transforms-3\189e80978ed2f28e12fcb892018fb934\transformed\fragment-1.3.6\res
+com.godot.game-lifecycle-viewmodel-2.3.1-3 C:\Users\cedet\.gradle\caches\transforms-3\3102a421f9f9c72d52e08f6fe09310fd\transformed\lifecycle-viewmodel-2.3.1\res
+com.godot.game-jetified-play-services-auth-19.0.0-4 C:\Users\cedet\.gradle\caches\transforms-3\3ff3a3f95ceed6f3df7dc4894d4593e8\transformed\jetified-play-services-auth-19.0.0\res
+com.godot.game-jetified-savedstate-1.1.0-5 C:\Users\cedet\.gradle\caches\transforms-3\94b972ed44b18279006052b701b4135c\transformed\jetified-savedstate-1.1.0\res
+com.godot.game-jetified-play-services-basement-17.4.0-6 C:\Users\cedet\.gradle\caches\transforms-3\9996bd75847dd1a9fc3a304c96cf41b6\transformed\jetified-play-services-basement-17.4.0\res
+com.godot.game-core-1.2.0-7 C:\Users\cedet\.gradle\caches\transforms-3\9bcb1a65f5938aad264f4d73e9a06f28\transformed\core-1.2.0\res
+com.godot.game-jetified-godot-lib.template_debug-8 C:\Users\cedet\.gradle\caches\transforms-3\9c4b9aee53deacd0a8523d91f0bff37e\transformed\jetified-godot-lib.template_debug\res
+com.godot.game-pngs-9 D:\repos\perso\climbingPanda\ClimbingPanda\android\build\build\generated\res\pngs\debug
+com.godot.game-resValues-10 D:\repos\perso\climbingPanda\ClimbingPanda\android\build\build\generated\res\resValues\debug
+com.godot.game-rs-11 D:\repos\perso\climbingPanda\ClimbingPanda\android\build\build\generated\res\rs\debug
+com.godot.game-mergeDebugResources-12 D:\repos\perso\climbingPanda\ClimbingPanda\android\build\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.godot.game-mergeDebugResources-13 D:\repos\perso\climbingPanda\ClimbingPanda\android\build\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.godot.game-merged_res-14 D:\repos\perso\climbingPanda\ClimbingPanda\android\build\build\intermediates\merged_res\debug
+com.godot.game-build-15 D:\repos\perso\climbingPanda\ClimbingPanda\android\build\res
+com.godot.game-debug-16 D:\repos\perso\climbingPanda\ClimbingPanda\android\build\src\debug\res

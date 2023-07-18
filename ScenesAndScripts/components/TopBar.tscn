@@ -233,3 +233,4 @@ theme = SubResource("Theme_yfbyq")
 text = "0"
 
 [connection signal="pressed" from="OptionsButton" to="." method="_on_options_button_pressed"]
+[connection signal="pressed" from="ScoreBoard" to="." method="_on_score_board_pressed"]
