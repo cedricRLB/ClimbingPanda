@@ -1,0 +1,76 @@
+extends Node2D
+
+var laneMain = preload("res://ScenesAndScripts/Game/blocs/lane_bloc.tscn")
+var obstacle1 = preload("res://ScenesAndScripts/Game/obstacleOneLane.tscn")
+
+var cameraSpeed = 1
+var score = 0
+var prob = 10
+
+var yStack = 0
+var rand = RandomNumberGenerator.new()
+var speed = 1
+var ratio = 0.1
+
+func _ready():
+	rand.randomize()
+	addRow(3)
+	addRow(3)
+	addRow(3)
+	addRow(3)
+	addRow(3)
+	$Timer.start()
+
+func addRow(nb):
+	for x in 3:
+		nb += addBloc(x, nb)
+	yStack -= 300
+
+func addBloc(x, nb):
+	var bloc
+	var valRes = 0
+	if (randi() % prob == 0 && nb < 2 ):
+		bloc = obstacle1.instantiate()
+		valRes += 1
+	else :
+		bloc = laneMain.instantiate()
+	bloc.position.y = yStack
+	$Scene.get_node("Lane"+str(x)).add_child(bloc)
+	return valRes
+
+func removeRow():
+	for x in 3:
+		var node = $Scene.get_node("Lane"+str(x))
+		node.remove_child(node.get_child(0))
+
+func _process(delta):
+	if (-$Scene.position.y >= yStack+1000 && -$Scene.position.y-200 <= yStack+1000):
+		addRow(0)
+		removeRow()
+		score += 1
+		get_parent().setScore(score)
+
+func _on_timer_timeout():
+	var tween = get_tree().create_tween()
+	tween.tween_property($Scene, "position", Vector2(0, -yStack-500), speed)
+	$Timer.wait_time = speed
+	speed -= 0.005
+
+func _unhandled_key_input(event):
+	if event.pressed and event.keycode == KEY_RIGHT:
+		moveRight()
+	if event.pressed and event.keycode == KEY_LEFT:
+		moveLeft()
+
+func moveRight():
+	$Panda.goRight()
+
+func moveLeft():
+	$Panda.goLeft()
+
+func gameOver():
+	var tween = get_tree().get_processed_tweens()[0]
+	tween.stop()
+	speed = 0
+	$Timer.stop()
+	get_parent().gameOver()

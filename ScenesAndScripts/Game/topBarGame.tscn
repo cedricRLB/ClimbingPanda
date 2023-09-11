@@ -1,0 +1,175 @@
+[gd_scene load_steps=11 format=3 uid="uid://pxlcr2ka1k68"]
+
+[ext_resource type="Script" path="res://ScenesAndScripts/Game/topBarGame.gd" id="1_7fcu0"]
+[ext_resource type="Texture2D" uid="uid://bh7rqoj6225ce" path="res://Ressources/img/topBar/Groupe 49@3x.png" id="1_lkt01"]
+[ext_resource type="Texture2D" uid="uid://4afvvh7yqfms" path="res://Ressources/img/icons/Gems@3x.png" id="2_a8t8a"]
+[ext_resource type="FontFile" uid="uid://ci2tmubx8av7v" path="res://Ressources/fonts/Outfit-Bold.ttf" id="3_l6g54"]
+[ext_resource type="Texture2D" uid="uid://dg30aw6k2mxy5" path="res://Ressources/img/topBar/Groupe 51@3x.png" id="4_n88y0"]
+[ext_resource type="Texture2D" uid="uid://le6pyv0uaody" path="res://Ressources/img/icons/coin@3x.png" id="5_0hrvm"]
+[ext_resource type="Texture2D" uid="uid://badp37ecg1swf" path="res://Ressources/img/Game/Groupe 53.png" id="6_4im3y"]
+[ext_resource type="FontFile" uid="uid://0mkkl66gjf15" path="res://Ressources/fonts/Outfit-Black.ttf" id="7_pocs0"]
+
+[sub_resource type="Theme" id="Theme_wh26h"]
+default_font = ExtResource("3_l6g54")
+default_font_size = 20
+
+[sub_resource type="Theme" id="Theme_rbgxk"]
+default_font = ExtResource("7_pocs0")
+default_font_size = 28
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 0.131
+offset_bottom = 0.23999
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7fcu0")
+
+[node name="Gems" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -160.0
+offset_top = 30.0
+offset_right = -30.0
+offset_bottom = 60.0
+grow_horizontal = 0
+texture = ExtResource("1_lkt01")
+expand_mode = 1
+
+[node name="gem" type="TextureRect" parent="Gems"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -21.0
+offset_right = 38.0
+offset_bottom = 66.0
+grow_horizontal = 0
+grow_vertical = 2
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("2_a8t8a")
+
+[node name="GemTag" type="Label" parent="Gems"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.0
+offset_top = -11.0
+offset_right = 47.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_wh26h")
+text = "2.5K"
+horizontal_alignment = 2
+
+[node name="AddGem" type="TextureButton" parent="Gems"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -10.0
+offset_top = -17.0
+offset_right = 71.0
+offset_bottom = 67.0
+grow_vertical = 2
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("4_n88y0")
+stretch_mode = 0
+
+[node name="Coins" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -330.0
+offset_top = 30.0
+offset_right = -200.0
+offset_bottom = 60.0
+grow_horizontal = 0
+texture = ExtResource("1_lkt01")
+expand_mode = 1
+
+[node name="coin" type="TextureRect" parent="Coins"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -18.0
+offset_right = 61.0
+offset_bottom = 69.0
+grow_horizontal = 0
+grow_vertical = 2
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("5_0hrvm")
+
+[node name="CoinTag" type="Label" parent="Coins"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.0
+offset_top = -11.0
+offset_right = 47.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_wh26h")
+text = "2.5K"
+horizontal_alignment = 2
+
+[node name="AddCoins" type="TextureButton" parent="Coins"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -10.0
+offset_top = -17.0
+offset_right = 71.0
+offset_bottom = 67.0
+grow_vertical = 2
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("4_n88y0")
+stretch_mode = 0
+
+[node name="Score" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 91.0
+offset_top = 79.0
+offset_right = 241.0
+offset_bottom = 119.0
+grow_horizontal = 2
+texture = ExtResource("6_4im3y")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Score"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.067
+anchor_right = 0.933
+anchor_bottom = 1.0
+offset_left = -0.0500002
+offset_right = 0.0500031
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_rbgxk")
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1

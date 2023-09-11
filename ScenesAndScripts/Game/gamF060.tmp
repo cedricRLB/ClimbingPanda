@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3 uid="uid://dpmn07blx8cil"]
+
+[ext_resource type="Script" path="res://ScenesAndScripts/Game/gameScene.gd" id="1_snkyk"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_snkyk")
+
+[node name="Scene" type="Node2D" parent="."]
+
+[node name="Lane0" type="Node2D" parent="Scene"]
+position = Vector2(135, 850)
+
+[node name="Lane1" type="Node2D" parent="Scene"]
+position = Vector2(270, 850)
+
+[node name="Lane2" type="Node2D" parent="Scene"]
+position = Vector2(405, 850)
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.5
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

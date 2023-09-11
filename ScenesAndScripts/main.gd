@@ -3,6 +3,8 @@ extends Control
 var LoadingScene = preload("res://ScenesAndScripts/components/LoadingScreen.tscn")
 var previousScene = "res://ScenesAndScripts/MainMenu/MainMenu.tscn"
 
+var Game = "res://ScenesAndScripts/Game/game.tscn"
+
 func _ready():
 	to_scene(previousScene);
 
@@ -19,3 +21,5 @@ func to_scene(scene):
 	add_child(loader)
 	get_node("LoadingScreen").load_scene(scene)
 
+func to_game():
+	to_scene(Game)
