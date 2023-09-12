@@ -26,6 +26,7 @@ func goLeft():
 
 func Die():
 	get_parent().gameOver()
+	canMove = false
 
 
 func _on_timer_timeout():

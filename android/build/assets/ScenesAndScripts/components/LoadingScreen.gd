@@ -27,16 +27,17 @@ func load_scene(scene):
 	activeScene = scene
 
 func _process(delta):
-	scene_load_status = ResourceLoader.load_threaded_get_status(activeScene, progress)
-	progress_bar.value = progress[0] * 100
-	if scene_load_status == ResourceLoader.THREAD_LOAD_LOADED:
-		scene_load_status = "ok"
-		var scene = ResourceLoader.load_threaded_get(activeScene).instantiate()
-		for n in get_parent().get_node("Scene").get_children():
-			get_parent().get_node("Scene").remove_child(n)
-			n.queue_free()
-		get_parent().get_node("Scene").add_child(scene)
-		Disapear()
+	if (activeScene != null):
+		scene_load_status = ResourceLoader.load_threaded_get_status(activeScene, progress)
+		progress_bar.value = progress[0] * 100
+		if scene_load_status == ResourceLoader.THREAD_LOAD_LOADED:
+			scene_load_status = "ok"
+			var scene = ResourceLoader.load_threaded_get(activeScene).instantiate()
+			for n in get_parent().get_node("Scene").get_children():
+				get_parent().get_node("Scene").remove_child(n)
+				n.queue_free()
+			get_parent().get_node("Scene").add_child(scene)
+			Disapear()
 
 
 func _on_timer_timeout():

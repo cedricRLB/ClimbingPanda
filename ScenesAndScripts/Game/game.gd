@@ -20,6 +20,7 @@ func _on_b_right_pressed():
 
 func gameOver():
 	if (Profile.getBestScore() < score):
-		if ServiceManager.play_service.isSignedIn():
-			ServiceManager.play_service.submitLeaderBoardScore("CgkIxor6qvEPEAIQBA", score)
+		if ServiceManager.play_service != null:
+			if ServiceManager.play_service.isSignedIn():
+				ServiceManager.play_service.submitLeaderBoardScore("CgkIxor6qvEPEAIQBA", score)
 		Profile.setBestScore(score)

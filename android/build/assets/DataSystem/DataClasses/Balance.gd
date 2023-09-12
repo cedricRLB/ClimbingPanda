@@ -20,6 +20,10 @@ func setCoins(value):
 	ProfileDictionary['coins'] = int(value)
 	writeFile()
 
+func addCoins(value):
+	ProfileDictionary['coins'] += int(value)
+	writeFile()
+
 func getGems():
 	return ProfileDictionary['gems']
 
