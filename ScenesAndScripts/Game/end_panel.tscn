@@ -1,0 +1,153 @@
+[gd_scene load_steps=8 format=3 uid="uid://dr7rqejlb8q4m"]
+
+[ext_resource type="Texture2D" uid="uid://b04gfln452d0t" path="res://Ressources/settingsPopUp/Composant 25 – 2.png" id="1_7kj02"]
+[ext_resource type="Script" path="res://ScenesAndScripts/Game/end_panel.gd" id="1_nvrnw"]
+[ext_resource type="Texture2D" uid="uid://dx6t8nsb2t46o" path="res://Ressources/img/Shop/Composant 29 – 1.png" id="2_0y8b2"]
+[ext_resource type="FontFile" uid="uid://0mkkl66gjf15" path="res://Ressources/fonts/Outfit-Black.ttf" id="3_yxccs"]
+
+[sub_resource type="Theme" id="Theme_y4oi6"]
+default_font = ExtResource("3_yxccs")
+default_font_size = 24
+
+[sub_resource type="Theme" id="Theme_3jdnc"]
+default_font = ExtResource("3_yxccs")
+default_font_size = 28
+
+[sub_resource type="Theme" id="Theme_33650"]
+default_font = ExtResource("3_yxccs")
+default_font_size = 22
+
+[node name="EndPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nvrnw")
+
+[node name="Panel" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -190.0
+offset_top = -121.5
+offset_right = 190.0
+offset_bottom = 121.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_7kj02")
+
+[node name="Replay" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -160.0
+offset_top = -103.0
+offset_right = -10.0
+offset_bottom = -23.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("2_0y8b2")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Panel/Replay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme = SubResource("Theme_y4oi6")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "tradRetry"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Quit" type="TextureButton" parent="Panel"]
+self_modulate = Color(1, 0.34902, 1, 1)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = -103.0
+offset_right = 160.0
+offset_bottom = -23.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("2_0y8b2")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Panel/Quit"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme = SubResource("Theme_y4oi6")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "tradQuit"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NB" type="Label" parent="Panel"]
+modulate = Color(1, 1, 0, 1)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 14.0
+offset_bottom = 53.0
+grow_horizontal = 2
+theme = SubResource("Theme_3jdnc")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "tradBestScore"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="Label2" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 35.0
+offset_top = -44.0
+offset_right = 179.0
+offset_bottom = -13.0
+grow_vertical = 2
+theme = SubResource("Theme_33650")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "tradScore"
+horizontal_alignment = 2
+
+[node name="Score" type="Label" parent="Panel/Label2"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.118
+anchor_top = 0.5
+anchor_right = 1.118
+anchor_bottom = 0.5
+offset_left = 0.00799561
+offset_top = -15.5
+offset_right = 144.008
+offset_bottom = 15.5
+grow_vertical = 2
+theme = SubResource("Theme_33650")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+
+[connection signal="pressed" from="Panel/Replay" to="." method="_on_replay_pressed"]
+[connection signal="pressed" from="Panel/Quit" to="." method="_on_quit_pressed"]

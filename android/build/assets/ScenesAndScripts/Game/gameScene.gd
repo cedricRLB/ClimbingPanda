@@ -9,10 +9,13 @@ var prob = 10
 
 var yStack = 0
 var rand = RandomNumberGenerator.new()
-var speed = 1
+var speed = 2
 var ratio = 0.1
 
 func _ready():
+	init()
+
+func init():
 	rand.randomize()
 	addRow(3)
 	addRow(3)
@@ -20,6 +23,7 @@ func _ready():
 	addRow(3)
 	addRow(3)
 	$Timer.start()
+
 
 func addRow(nb):
 	for x in 3:
@@ -54,7 +58,8 @@ func _on_timer_timeout():
 	var tween = get_tree().create_tween()
 	tween.tween_property($Scene, "position", Vector2(0, -yStack-500), speed)
 	$Timer.wait_time = speed
-	speed -= 0.005
+	if speed > 0.2 :
+		speed -= 0.02
 
 func _unhandled_key_input(event):
 	if event.pressed and event.keycode == KEY_RIGHT:
@@ -69,8 +74,9 @@ func moveLeft():
 	$Panda.goLeft()
 
 func gameOver():
-	var tween = get_tree().get_processed_tweens()[0]
-	tween.stop()
+	var tween = get_tree().get_processed_tweens()
+	for t in tween:
+		t.stop()
 	speed = 0
 	$Timer.stop()
 	get_parent().gameOver()

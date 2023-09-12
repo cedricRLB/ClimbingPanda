@@ -39,3 +39,7 @@ LegendaryTrad,LEGENDARY,LEGENDAIRE
 ChestTrad,CHEST,COFFRE
 OpenTrad,OPEN,OUVRIR
 ForTrad,FOR,POUR
+tradBestScore,NEW BEST SCORE,NOUVEAU RECORD
+tradScore,Score,Score
+tradRetry,Retry,Rejouer
+tradQuit,Quit,Quiter
