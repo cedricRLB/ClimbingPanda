@@ -24,6 +24,7 @@ func _ready():
 func _on_sign_in_success(userprofile):
 	print("Sign in succesfull")
 	get_tree().get_root().get_node("Main/Scene/MainMenu/PopUp").actualiseConnectionButton()
+	play_service.submitLeaderBoardScore("CgkIxor6qvEPEAIQBA", Profile.getBestScore())
 
 func _on_sign_in_failed(error):
 	print("Error: " + str(error))
@@ -39,7 +40,7 @@ func _on_leaderboard_score_submitted(id):
 	print("leaderboard submit success: " + id)
 
 func _on_leaderboard_score_submitting_failed(id):
-	print("leaderboard submit falied: " + id)
+	print("leaderboard submit failed: " + id)
 
 func _on_leaderboard_score_retrieved(leaderboardId : String, playerScore : String):
 	var json = JSON.new()
