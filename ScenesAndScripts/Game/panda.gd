@@ -4,6 +4,8 @@ var space = [135,270,405]
 var lane = 1
 var canMove = true
 var y = 0
+var hasShield = false
+var isInvicible = false;
 
 func _ready():
 	y = self.position.y
@@ -21,5 +23,20 @@ func goLeft():
 		tween.tween_property(self, "position", Vector2(space[lane],y), 0.1)
 
 func Die():
-	get_parent().gameOver()
-	canMove = false
+	if !isInvicible:
+		if hasShield:
+			hasShield = false
+			$Shield.hide()
+		else:
+			get_parent().gameOver()
+			canMove = false
+
+func GiveShield():
+	hasShield = true
+	$Shield.show()
+
+func invincible():
+	isInvicible = true
+
+func uninvincible():
+	isInvicible = false

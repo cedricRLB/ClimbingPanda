@@ -5,12 +5,14 @@ var obstacle1 = preload("res://ScenesAndScripts/Game/obstacleOneLane.tscn")
 
 var cameraSpeed = 1
 var score = 0
-var prob = 10
+var probObstacle = 10
 
 var yStack = 0
 var rand = RandomNumberGenerator.new()
-var speed = 1.69
-var ratio = 0.02
+var speed = 1.5
+var ratio = 0.999
+var speedSave = 1.5
+var isBoosted = false
 
 func _ready():
 	init()
@@ -33,7 +35,7 @@ func addRow(nb):
 func addBloc(x, nb):
 	var bloc
 	var valRes = 0
-	if (randi() % prob == 0 && nb < 2 ):
+	if (randi() % 100 < probObstacle && nb < 2 ):
 		bloc = obstacle1.instantiate()
 		valRes += 1
 	else :
@@ -48,18 +50,19 @@ func removeRow():
 		node.remove_child(node.get_child(0))
 
 func _process(delta):
-	if (-$Scene.position.y >= yStack+1000 && -$Scene.position.y-200 <= yStack+1000):
+	if (-$Scene.position.y >= yStack+200 && -$Scene.position.y-200 <= yStack+800):
 		addRow(0)
 		removeRow()
 		score += 1
 		get_parent().setScore(score)
 
-func _on_timer_timeout():
+func _on_timer_timeout(): 
 	var tween = get_tree().create_tween()
-	tween.tween_property($Scene, "position", Vector2(0, -yStack-700), speed)
+	tween.tween_property($Scene, "position", Vector2(0, $Scene.position.y+1000), speed)
+	print("$")
 	$Timer.wait_time = speed
-	if speed > 0.5 :
-		speed -= ratio
+	if speed > 0.5:
+		speed *= ratio
 
 func _unhandled_key_input(event):
 	if event.pressed and event.keycode == KEY_RIGHT:
@@ -80,3 +83,24 @@ func gameOver():
 	speed = 0
 	$Timer.stop()
 	get_parent().gameOver()
+
+func Boost():
+	if isBoosted == false:
+		speedSave = speed
+		speed = 0.4
+		$TimerBoost.start()
+		_on_timer_timeout()
+		$Timer.start()
+		isBoosted = true
+		$Panda.invincible()
+
+
+func _on_timer_boost_timeout():
+	speed = speedSave
+	isBoosted = false
+	$Panda.uninvincible()
+	_on_timer_timeout()
+	$Timer.start()
+
+func Shield():
+	$Panda.GiveShield()

@@ -9,17 +9,16 @@
 script = ExtResource("1_im4ea")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-scale = Vector2(0.2, 0.2)
 texture = ExtResource("1_0ff3b")
 
 [node name="ColorRect" type="ColorRect" parent="Sprite2D"]
-anchors_preset = -1
-anchor_right = 0.315
-anchor_bottom = 0.3
-offset_left = -225.0
-offset_top = -225.0
-offset_right = -260.73
-offset_bottom = -240.9
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -50.0
+offset_top = -50.0
+offset_right = -250.0
+offset_bottom = -250.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(1, 0, 0, 0.580392)

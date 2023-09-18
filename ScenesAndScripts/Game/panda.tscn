@@ -15,3 +15,11 @@ texture = ExtResource("1_ehskr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("CircleShape2D_6r20t")
+
+[node name="Shield" type="ColorRect" parent="."]
+visible = false
+offset_left = -75.0
+offset_top = -75.0
+offset_right = 75.0
+offset_bottom = 75.0
+color = Color(0.160784, 1, 1, 0.533333)
