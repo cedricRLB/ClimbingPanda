@@ -9,8 +9,8 @@ var prob = 10
 
 var yStack = 0
 var rand = RandomNumberGenerator.new()
-var speed = 2
-var ratio = 0.1
+var speed = 1.69
+var ratio = 0.02
 
 func _ready():
 	init()
@@ -56,10 +56,10 @@ func _process(delta):
 
 func _on_timer_timeout():
 	var tween = get_tree().create_tween()
-	tween.tween_property($Scene, "position", Vector2(0, -yStack-500), speed)
+	tween.tween_property($Scene, "position", Vector2(0, -yStack-700), speed)
 	$Timer.wait_time = speed
-	if speed > 0.2 :
-		speed -= 0.02
+	if speed > 0.5 :
+		speed -= ratio
 
 func _unhandled_key_input(event):
 	if event.pressed and event.keycode == KEY_RIGHT:

@@ -18,6 +18,7 @@ position = Vector2(270, 850)
 position = Vector2(405, 850)
 
 [node name="Timer" type="Timer" parent="."]
+wait_time = 0.1
 
 [node name="Panda" parent="." instance=ExtResource("2_63d1e")]
 position = Vector2(270, 800)
